@@ -1,8 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T14:16:50Z",
+ "generated_at": "2026-12-01T15:32:20Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:76068",
+   "employer": "Adventist Health",
+   "title": "RN, Full Time, Night",
+   "location": "Saint Helena, CA, United States",
+   "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76068",
+   "source": "adventist",
+   "kind": "posting",
+   "found_at": "2026-12-01T15:30:31Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "Saint Helena",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T15:31:18Z"
+   }
+  },
   {
    "id": "find:12153",
    "employer": "UCSF Health",
