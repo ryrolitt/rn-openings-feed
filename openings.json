@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T04:02:36Z",
+ "generated_at": "2026-12-01T04:12:38Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -470,7 +470,18 @@
    "found_at": "2026-12-01T03:55:32Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 3,
+    "experience_quote": "3 years RN experience in healthcare.",
+    "behavioral_health": false,
+    "employment_type": "Full Time",
+    "work_city": "Healdsburg",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T04:12:21Z"
+   }
   },
   {
    "id": "find:R-145843",
