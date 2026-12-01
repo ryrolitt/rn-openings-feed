@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T21:19:53Z",
+ "generated_at": "2026-12-01T22:20:23Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -40388,7 +40388,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -40715,31 +40715,6 @@
    "tracked": true,
    "close_at": null,
    "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-12-sfcjl-sf-geropsych-apu-perdiem-pm-4507384009",
-   "employer": "San Francisco Campus for Jewish Living",
-   "title": "Registered Nurse, Acute Psychiatric Unit (APU), On-Call/Per Diem, PM 3-11:30 (Greenhouse 4507384009)",
-   "location": "",
-   "url": "https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4507384009",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no close date on the employer page)",
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
