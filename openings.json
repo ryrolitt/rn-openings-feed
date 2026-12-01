@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T03:58:26Z",
+ "generated_at": "2026-12-01T04:02:36Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -14,7 +14,18 @@
    "found_at": "2026-12-01T03:56:10Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Minimum of one (1) year recent experience as a Registered Nurse in Ambulatory Cardiology and/or related RN experience in an Ambulatory Clinic; including telephone triage and in-basket messaging with patients.",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:56:43Z"
+   }
   },
   {
    "id": "find:75862",
@@ -27,7 +38,18 @@
    "found_at": "2026-12-01T03:55:52Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "Saint Helena",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:56:51Z"
+   }
   },
   {
    "id": "find:5563645",
@@ -40,7 +62,18 @@
    "found_at": "2026-12-01T03:55:46Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 3,
+    "experience_quote": "Three (3) years of full-time Registered Nurse (RN) experience, of which one (1) year must have been within the last three (3) years, in an accredited hospital, clinic, or healthcare setting.",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "Santa Clara County",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:56:54Z"
+   }
   },
   {
    "id": "find:R-146617",
@@ -53,7 +86,18 @@
    "found_at": "2026-12-01T03:55:40Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: Two years recent relevant experience",
+    "behavioral_health": false,
+    "employment_type": "Full Time",
+    "work_city": "Mountain View",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:56:56Z"
+   }
   },
   {
    "id": "find:R-143542",
@@ -66,7 +110,18 @@
    "found_at": "2026-12-01T03:55:40Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Minimum one-year current experience in area of specialty Required",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "Oakland",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:00Z"
+   }
   },
   {
    "id": "find:R-146637",
@@ -79,7 +134,18 @@
    "found_at": "2026-12-01T03:55:40Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "Minimum two year current experience in area of specialty Required",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "Castro Valley",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:06Z"
+   }
   },
   {
    "id": "find:R-146540",
@@ -92,7 +158,18 @@
    "found_at": "2026-12-01T03:55:40Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "Minimum two year current experience in area of specialty Required",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "Castro Valley",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:11Z"
+   }
   },
   {
    "id": "find:R-146842",
@@ -105,7 +182,18 @@
    "found_at": "2026-12-01T03:55:40Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years of recent relevant experience.",
+    "behavioral_health": false,
+    "employment_type": "Per Diem/Casual",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:12Z"
+   }
   },
   {
    "id": "find:R-147430",
@@ -118,7 +206,18 @@
    "found_at": "2026-12-01T03:55:40Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years of recent NICU experience.",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:17Z"
+   }
   },
   {
    "id": "find:R-147382",
@@ -131,7 +230,18 @@
    "found_at": "2026-12-01T03:55:40Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:19Z"
+   }
   },
   {
    "id": "find:R-147444",
@@ -144,7 +254,18 @@
    "found_at": "2026-12-01T03:55:40Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years of recent relevant experience.",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "Antioch",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:23Z"
+   }
   },
   {
    "id": "find:R-147443",
@@ -157,7 +278,18 @@
    "found_at": "2026-12-01T03:55:40Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years of recent relevant experience.",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "Antioch",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:28Z"
+   }
   },
   {
    "id": "find:R-147360",
@@ -170,7 +302,18 @@
    "found_at": "2026-12-01T03:55:40Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years of recent relevant experience",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "Santa Rosa",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:32Z"
+   }
   },
   {
    "id": "find:R-148091",
@@ -183,7 +326,18 @@
    "found_at": "2026-12-01T03:55:40Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years recent relevant experience",
+    "behavioral_health": false,
+    "employment_type": "Full Time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:35Z"
+   }
   },
   {
    "id": "find:R-148094",
@@ -196,7 +350,18 @@
    "found_at": "2026-12-01T03:55:40Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "2 years recent relevant experience",
+    "behavioral_health": false,
+    "employment_type": "Per Diem",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:40Z"
+   }
   },
   {
    "id": "find:R2661115",
@@ -209,7 +374,18 @@
    "found_at": "2026-12-01T03:55:39Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "Palo Alto",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:45Z"
+   }
   },
   {
    "id": "find:104005267152",
@@ -222,7 +398,18 @@
    "found_at": "2026-12-01T03:55:37Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Experience: Minimum of 1 1 or more years of Dialysis RN experience.",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "Palo Alto",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:49Z"
+   }
   },
   {
    "id": "find:104010787088",
@@ -235,7 +422,18 @@
    "found_at": "2026-12-01T03:55:35Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One year recent (within the last three years) experience as a Registered Nurse in the Emergency Department",
+    "behavioral_health": false,
+    "employment_type": "Part-time",
+    "work_city": "Vallejo",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "2026-11-30",
+    "checked_at": "2026-12-01T03:57:55Z"
+   }
   },
   {
    "id": "find:104010785616",
@@ -248,7 +446,18 @@
    "found_at": "2026-12-01T03:55:35Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One year recent (within the last three years) experience as a Registered Nurse in the Emergency Department",
+    "behavioral_health": false,
+    "employment_type": "Part-time",
+    "work_city": "Vallejo",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:58:00Z"
+   }
   },
   {
    "id": "find:466668",
