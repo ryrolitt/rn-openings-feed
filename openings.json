@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T19:27:06Z",
+ "generated_at": "2026-12-02T19:30:55Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -152,17 +152,28 @@
    "tracked": false
   },
   {
-   "id": "find:73935",
-   "employer": "Adventist Health",
-   "title": "RN, Per Diem, Dayshift, Surgery",
+   "id": "tracked:2026-12-adventist-st-helena-surgery-perdiem-73935",
+   "employer": "Adventist Health St. Helena",
+   "title": "RN, Per Diem, Dayshift, Surgery (Oracle 73935)",
    "location": "Saint Helena, CA, United States",
    "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73935",
-   "source": "adventist",
+   "source": "tracked",
    "kind": "posting",
    "found_at": "2026-12-02T15:30:29Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (ExternalPostedEndDate null on Oracle 12/2)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume"
+   ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -245,6 +256,41 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-02T15:33:01Z"
+   }
+  },
+  {
+   "id": "tracked:2026-12-stanford-inpatient-psych-aau-h2-r2661846",
+   "employer": "Stanford Health Care (Palo Alto, 300 Pasteur)",
+   "title": "Clinical Nurse (RN) - Inpatient Psychiatry (AAU H2) - 0.90 FTE, 12-hr, Day Shift (R2661846)",
+   "location": "PALO ALTO, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2661846",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-02T15:30:14Z",
+   "bh_tag": true,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no close date on the employer page)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume"
+   ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "1 year of RN experience in an acute Behavioral Health setting required, 2 years strongly preferred",
+    "behavioral_health": true,
+    "employment_type": "Full-time",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:28Z"
    }
   },
   {
@@ -341,30 +387,6 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-02T15:33:23Z"
-   }
-  },
-  {
-   "id": "find:R2661846",
-   "employer": "stanford_health",
-   "title": "Clinical Nurse (RN) - Inpatient Psychiatry (AAU H2) - 0.90 FTE, 12-hr, Day Shift",
-   "location": "PALO ALTO, California, United States of America",
-   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2661846",
-   "source": "stanford_health",
-   "kind": "posting",
-   "found_at": "2026-12-02T15:30:14Z",
-   "bh_tag": true,
-   "tier": null,
-   "tracked": false,
-   "screen": {
-    "new_grad_ok": false,
-    "experience_years_required": 1,
-    "experience_quote": "1 year of RN experience in an acute Behavioral Health setting required, 2 years strongly preferred",
-    "behavioral_health": true,
-    "employment_type": "Full-time",
-    "work_city": "PALO ALTO",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-02T15:33:28Z"
    }
   },
   {
@@ -10772,6 +10794,30 @@
    }
   },
   {
+   "id": "find:10393",
+   "employer": "UCSF Health",
+   "title": "Registered Nurse - Behavioral Health Nurse",
+   "location": "San Francisco, CA, United States",
+   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10393",
+   "source": "ucsf_oracle",
+   "kind": "posting",
+   "found_at": "2026-11-05T17:50:49Z",
+   "bh_tag": true,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Minimum one (1) year of recent acute care/inpatient hospital experience.",
+    "behavioral_health": true,
+    "employment_type": "",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-11-05T17:54:23Z"
+   }
+  },
+  {
    "id": "find:11306",
    "employer": "UCSF Health",
    "title": "Registered Nurse - Operating Room",
@@ -11773,42 +11819,6 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-11-06T15:32:19Z"
-   }
-  },
-  {
-   "id": "tracked:2026-ucsf-health-ed-behavioral-health-rn-10393",
-   "employer": "UCSF Health (Parnassus ED)",
-   "title": "Registered Nurse - Behavioral Health Nurse, Emergency Department (req 10393, CLIN NURSE 2, 0.9 FTE, 12h days)",
-   "location": "San Francisco, CA, United States",
-   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10393",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": "2026-11-04T16:40:00+00:00",
-   "bh_tag": true,
-   "tier": null,
-   "tracked": true,
-   "close_at": "2026-11-10T00:00:00-08:00",
-   "close_source": "UCSF Oracle HCM recruitingCEJobRequisitionDetails ById 10393, read 2026-11-04 08:40 PT: ExternalPostedEndDate '2026-11-10T08:00:00+00:00' (= 00:00 PT Tue 11/10, locks start of 11/10, act by Mon 11/9).",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "Resume (required slot)",
-    "Cover letter (recommended slot)"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
-   "screen": {
-    "new_grad_ok": false,
-    "experience_years_required": 1,
-    "experience_quote": "Minimum one (1) year of recent acute care/inpatient hospital experience.",
-    "behavioral_health": true,
-    "employment_type": "",
-    "work_city": "San Francisco",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-11-05T17:54:23Z"
    }
   },
   {
@@ -22453,29 +22463,17 @@
    }
   },
   {
-   "id": "tracked:2026-auto-john-muir-rn-bhc-adult-psychiatric-services-inpatient-per-di-r0017918",
-   "employer": "John Muir Health (Behavioral Health Center, Concord)",
-   "title": "RN - BHC Adult Psychiatric Services-Inpatient - Per Diem - 8 Hour - Variable Shift (Concord), JR0017918, posted 10/12; repost of JR0017892, which rejected him 10/9",
+   "id": "find:JR0017918",
+   "employer": "john_muir",
+   "title": "RN - BHC Adult Psychiatric Services-Inpatient - Per Diem - 8 Hour - Variable Shift",
    "location": "Concord",
    "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Adult-Psychiatric-Services-Inpatient---Per-Diem---8-Hour---Variable-Shift_JR0017918",
-   "source": "tracked",
+   "source": "john_muir",
    "kind": "posting",
    "found_at": "2026-10-13T14:30:22Z",
    "bh_tag": true,
    "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "no close date on John Muir's Workday posting (rolling), read 2026-10-13",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
+   "tracked": false,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -41218,6 +41216,30 @@
    "license_by": null,
    "required_docs": [
     "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-sfcjl-rn-f2-weekend-am-perdiem-4436290009",
+   "employer": "San Francisco Campus for Jewish Living",
+   "title": "Registered Nurse, On-Call/Per Diem, AM shifts on weekends, Unit F2 (Greenhouse 4436290009)",
+   "location": "",
+   "url": "https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4436290009",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no close date on the employer page)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
     "resume"
    ],
    "last_seen_live": true,
