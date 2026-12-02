@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T15:36:25Z",
+ "generated_at": "2026-12-02T15:41:33Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -14,7 +14,18 @@
    "found_at": "2026-12-02T15:30:44Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "Minimum two years of recent Registered Nurse clinical experience in a Pediatric Emergency Department.",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "Oakland",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:32:05Z"
+   }
   },
   {
    "id": "find:12086",
@@ -27,7 +38,18 @@
    "found_at": "2026-12-02T15:30:44Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "Current direct-care RN experience in an acute inpatient rehabilitation setting OR previous direct-care RN experience in an acute inpatient rehabilitation setting within the preceding two (2) years.",
+    "behavioral_health": false,
+    "employment_type": "Full time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:32:09Z"
+   }
   },
   {
    "id": "find:12299",
@@ -40,7 +62,18 @@
    "found_at": "2026-12-02T15:30:44Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "2-5 years of recent Radiology nursing experience",
+    "behavioral_health": false,
+    "employment_type": "FT",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:32:15Z"
+   }
   },
   {
    "id": "find:12295",
@@ -53,7 +86,18 @@
    "found_at": "2026-12-02T15:30:44Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "2-3 years recent Adult Operating Room (OR) RN clinical experience",
+    "behavioral_health": false,
+    "employment_type": "FT",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:32:19Z"
+   }
   },
   {
    "id": "find:2252022",
@@ -118,7 +162,18 @@
    "found_at": "2026-12-02T15:30:29Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Per Diem",
+    "work_city": "Saint Helena",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:32:44Z"
+   }
   },
   {
    "id": "find:R-148126",
@@ -131,7 +186,18 @@
    "found_at": "2026-12-02T15:30:16Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years of recent relevant experience.",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:32:52Z"
+   }
   },
   {
    "id": "find:R-147905",
@@ -144,7 +210,18 @@
    "found_at": "2026-12-02T15:30:16Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: Two years recent relevant experience",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "San Carlos",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:32:56Z"
+   }
   },
   {
    "id": "find:R-142450",
@@ -157,7 +234,18 @@
    "found_at": "2026-12-02T15:30:16Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: Two years recent relevant experience",
+    "behavioral_health": false,
+    "employment_type": "Per Diem",
+    "work_city": "Mountain View",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:01Z"
+   }
   },
   {
    "id": "find:R2662243",
@@ -170,7 +258,18 @@
    "found_at": "2026-12-02T15:30:14Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 5,
+    "experience_quote": "Minimum of 5 years of nursing experience",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "San Jose",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:06Z"
+   }
   },
   {
    "id": "find:R2661911",
@@ -183,7 +282,18 @@
    "found_at": "2026-12-02T15:30:14Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "3 years of RN experience strongly preferred",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:11Z"
+   }
   },
   {
    "id": "find:R2662111",
@@ -196,7 +306,18 @@
    "found_at": "2026-12-02T15:30:14Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "2 years of RN experience required.",
+    "behavioral_health": false,
+    "employment_type": "Full time",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:17Z"
+   }
   },
   {
    "id": "find:R2660527",
@@ -209,7 +330,18 @@
    "found_at": "2026-12-02T15:30:14Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "1 year of RN experience within an acute surgical setting required, 2 years strongly preferred",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:23Z"
+   }
   },
   {
    "id": "find:R2661846",
@@ -222,7 +354,18 @@
    "found_at": "2026-12-02T15:30:14Z",
    "bh_tag": true,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "1 year of RN experience in an acute Behavioral Health setting required, 2 years strongly preferred",
+    "behavioral_health": true,
+    "employment_type": "Full-time",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:28Z"
+   }
   },
   {
    "id": "find:R2661824",
@@ -235,7 +378,18 @@
    "found_at": "2026-12-02T15:30:14Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 3,
+    "experience_quote": "Experience Qualifications Three (3) years of progressively responsible and directly related work experience required",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:35Z"
+   }
   },
   {
    "id": "find:104056540016",
@@ -261,7 +415,18 @@
    "found_at": "2026-12-02T15:30:11Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One year recent experience (within the last 3 years) as a registered nurse in L&D or completion of a KP training program",
+    "behavioral_health": false,
+    "employment_type": "Part-time",
+    "work_city": "Vacaville",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:43Z"
+   }
   },
   {
    "id": "find:104046116800",
@@ -274,7 +439,18 @@
    "found_at": "2026-12-02T15:30:11Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One year recent (within the last 3 years) experience as a Registered Nurse (RN) in an acute care Adult Services critical care unit or completion of a KP training program.",
+    "behavioral_health": false,
+    "employment_type": "Part-time",
+    "work_city": "San Leandro",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:50Z"
+   }
   },
   {
    "id": "find:104059364960",
@@ -287,7 +463,18 @@
    "found_at": "2026-12-02T15:30:11Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One year recent (within the last three years) experience as a Registered Nurse in the Emergency Department",
+    "behavioral_health": false,
+    "employment_type": "Part-time",
+    "work_city": "San Leandro",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:57Z"
+   }
   },
   {
    "id": "find:894831200",
