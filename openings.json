@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T15:41:33Z",
+ "generated_at": "2026-12-02T19:27:06Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -19310,7 +19310,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-02T13:17:37Z",
+   "window_checked_at": "2026-12-02T17:16:51Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -35684,7 +35684,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-02T13:17:35Z",
+   "window_checked_at": "2026-12-02T17:16:50Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -35717,7 +35717,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-02T13:17:37Z",
+   "window_checked_at": "2026-12-02T17:16:52Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -35750,7 +35750,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-02T13:17:39Z",
+   "window_checked_at": "2026-12-02T17:16:55Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -38504,7 +38504,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-02T15:17:08Z"
+   "window_checked_at": "2026-12-02T18:17:12Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -38952,7 +38952,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-02T13:17:35Z"
+   "window_checked_at": "2026-12-02T17:16:49Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
@@ -39168,7 +39168,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-02T13:17:35Z"
+   "window_checked_at": "2026-12-02T17:16:50Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
@@ -39520,7 +39520,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-02T13:17:37Z"
+   "window_checked_at": "2026-12-02T17:16:51Z"
   },
   {
    "id": "tracked:2026-kaiser-ncal-recruiter-kaylee-everson",
@@ -40464,7 +40464,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-02T13:17:37Z"
+   "window_checked_at": "2026-12-02T17:16:52Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
@@ -41126,7 +41126,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-02T13:17:38Z"
+   "window_checked_at": "2026-12-02T17:16:53Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -41148,7 +41148,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-02T13:17:38Z"
+   "window_checked_at": "2026-12-02T17:16:54Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
@@ -41164,56 +41164,6 @@
    "tracked": true,
    "close_at": null,
    "close_source": "NEOGOV print view read 2026-11-26 08:30 PT: 'CLOSING DATE Continuous', opened 09/04/2026",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-auto-el-camino-health-clinical-nurse-ii-0-8-days-behavioral-healt-ff5496bf",
-   "employer": "El Camino Health",
-   "title": "Clinical Nurse II, 0.8 FTE Days, Behavioral Health Acute (R00018188, Mountain View)",
-   "location": "",
-   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/Mountain-View-CA/Clinical-Nurse-II---08---Days---Behavioral-Health---Acute---MV_R00018188-1",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-11-el-camino-bh-acute-08-eves-r00018189",
-   "employer": "El Camino Health",
-   "title": "Clinical Nurse II, 0.8 FTE Evenings, Behavioral Health Acute (R00018189, Mountain View)",
-   "location": "",
-   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/Mountain-View-CA/Clinical-Nurse-II---08---Eves---Behavioral-Health---Acute---MV_R00018189",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
