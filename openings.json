@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T22:16:57Z",
+ "generated_at": "2026-12-03T23:17:18Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -1210,29 +1210,17 @@
    }
   },
   {
-   "id": "tracked:2026-12-stanford-medicine-aau-nights-r2661115",
-   "employer": "Stanford Health Care (Palo Alto)",
-   "title": "Clinical Nurse (RN), Medicine AAU, 0.9 FTE Nights, 12-hour (R2661115)",
+   "id": "find:R2661115",
+   "employer": "stanford_health",
+   "title": "Clinical Nurse (RN), Medicine AAU - 0.9 FTE Nights (12-HR)",
    "location": "PALO ALTO, California, United States of America",
    "url": "https://careers.stanfordhealthcare.org/us/en/job/R2661115",
-   "source": "tracked",
+   "source": "stanford_health",
    "kind": "posting",
    "found_at": "2026-12-01T03:55:39Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no close date on the employer page)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
+   "tracked": false,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
