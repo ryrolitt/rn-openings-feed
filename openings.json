@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T17:20:24Z",
+ "generated_at": "2026-12-03T18:20:41Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -862,29 +862,17 @@
    }
   },
   {
-   "id": "tracked:2026-12-adventist-st-helena-outpatient-surgery-75862",
+   "id": "find:75862",
    "employer": "Adventist Health",
-   "title": "RN, Full-time regular, Outpatient Surgery, 8-hour (Saint Helena, req 75862)",
+   "title": "RN",
    "location": "Saint Helena, CA, United States",
    "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75862",
-   "source": "tracked",
+   "source": "adventist",
    "kind": "posting",
    "found_at": "2026-12-01T03:55:52Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no close date on the employer page)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
+   "tracked": false,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -40634,7 +40622,7 @@
    "required_docs": [
     "resume"
    ],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -41162,7 +41150,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": true,
+   "last_seen_live": false,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
