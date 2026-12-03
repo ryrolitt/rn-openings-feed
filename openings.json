@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T19:20:59Z",
+ "generated_at": "2026-12-03T21:21:35Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -3748,29 +3748,17 @@
    }
   },
   {
-   "id": "tracked:2026-auto-adventist-st-helena-med-surg-ft-days-75844",
+   "id": "find:75844",
    "employer": "Adventist Health",
-   "title": "RN, Full Time Regular, Dayshift, Med/Surg Acute 2, 12-hour (Saint Helena, req 75844, posted 11/23)",
+   "title": "RN, Full Time Regular, Dayshift",
    "location": "Saint Helena, CA, United States",
    "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75844",
-   "source": "tracked",
+   "source": "adventist",
    "kind": "posting",
    "found_at": "2026-11-23T15:30:30Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
+   "tracked": false,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -19585,7 +19573,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-03T17:17:05Z",
+   "window_checked_at": "2026-12-03T21:17:16Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -35947,7 +35935,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-03T17:17:04Z",
+   "window_checked_at": "2026-12-03T21:17:14Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -35980,7 +35968,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-03T17:17:06Z",
+   "window_checked_at": "2026-12-03T21:17:16Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -36013,7 +36001,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-03T17:17:08Z",
+   "window_checked_at": "2026-12-03T21:17:19Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -38767,7 +38755,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-03T17:17:03Z"
+   "window_checked_at": "2026-12-03T21:17:13Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -39215,7 +39203,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-03T17:17:03Z"
+   "window_checked_at": "2026-12-03T21:17:13Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
@@ -39431,7 +39419,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-03T17:17:03Z"
+   "window_checked_at": "2026-12-03T21:17:14Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
@@ -39783,7 +39771,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-03T17:17:05Z"
+   "window_checked_at": "2026-12-03T21:17:15Z"
   },
   {
    "id": "tracked:2026-kaiser-ncal-recruiter-kaylee-everson",
@@ -40622,7 +40610,7 @@
    "required_docs": [
     "resume"
    ],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -40727,7 +40715,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-03T17:17:06Z"
+   "window_checked_at": "2026-12-03T21:17:16Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
@@ -41150,7 +41138,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -41367,7 +41355,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-03T17:17:06Z"
+   "window_checked_at": "2026-12-03T21:17:17Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -41389,7 +41377,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-03T17:17:06Z"
+   "window_checked_at": "2026-12-03T21:17:18Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
