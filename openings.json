@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T16:18:16Z",
+ "generated_at": "2026-12-03T16:40:11Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -41338,28 +41338,6 @@
    "window_checked_at": null
   },
   {
-   "id": "tracked:2026-11-sutter-eden-ed-new-grad-r145214",
-   "employer": "Sutter Eden Medical Center (Castro Valley)",
-   "title": "Staff Nurse I/New Grad, Emergency Services (R-145214)",
-   "location": "",
-   "url": "https://sutterhealth.wd1.myworkdayjobs.com/SH/job/Castro-Valley/Staff-Nurse-I-New-Grad--Emergency-Services_R-145214-1",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": null,
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
    "id": "tracked:2026-11-connections-sf-reset-rn-pt-days-4519732009",
    "employer": "Connections Health Solutions (RESET Center SF)",
    "title": "Registered Nurse (RN) (Part Time, 7a-3p) (Greenhouse 4519732009)",
@@ -41545,6 +41523,30 @@
     "resume"
    ],
    "last_seen_live": false,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-seneca-empower-strtp-subacute-rn-subac002291",
+   "employer": "Seneca Family of Agencies (Empower STRTP, San Leandro)",
+   "title": "Sub-Acute Nurse, Empower STRTP youth residential (UKG SUBAC002291)",
+   "location": "",
+   "url": "https://recruiting2.ultipro.com/SEN1004SFOA/JobBoard/e85807a6-557f-4b7f-b252-ea8bae0291e9/OpportunityDetail?opportunityId=97cbe017-1b36-4368-a580-e8e06a95edda",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no close date on the employer page)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume"
+   ],
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
