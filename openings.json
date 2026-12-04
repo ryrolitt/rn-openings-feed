@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T23:17:18Z",
+ "generated_at": "2026-12-04T00:17:44Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -40598,7 +40598,7 @@
    "required_docs": [
     "resume"
    ],
-   "last_seen_live": true,
+   "last_seen_live": false,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -41126,7 +41126,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -41239,31 +41239,6 @@
    "tracked": true,
    "close_at": "2026-12-01T00:00:00-08:00",
    "close_source": "John Muir Workday CXS JSON for JR0018055 (jmh.wd5.myworkdayjobs.com/wday/cxs/jmh/JohnMuirHealthCareers/job/Concord/..._JR0018055), field jobPostingInfo.endDate '2026-12-01', read 2026-11-22 14:15 PT. Workday gives a date with no time: treated as start of 12/1, act by Mon 11/30.",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-auto-stanford-university-research-nurse-1-201812",
-   "employer": "Stanford University",
-   "title": "Research Nurse 1, CTRU (Clinical and Translational Research Unit), req 201812, posted 11/23, FT",
-   "location": "",
-   "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/job/201812",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
