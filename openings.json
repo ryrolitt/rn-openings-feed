@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T16:20:37Z",
+ "generated_at": "2026-12-04T16:41:10Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -113,6 +113,39 @@
    }
   },
   {
+   "id": "tracked:2026-12-adventist-st-helena-cath-lab-rn-76452",
+   "employer": "Adventist Health St. Helena",
+   "title": "RN, Cath Lab, Full-time, Day Shift (Oracle 76452)",
+   "location": "Saint Helena, CA, United States",
+   "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76452",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-04T15:30:28Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": null,
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "Saint Helena",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-04T15:32:17Z"
+   }
+  },
+  {
    "id": "find:76453",
    "employer": "Adventist Health",
    "title": "Supervisor, RN, Day Shift, Full-time",
@@ -134,30 +167,6 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-04T15:32:13Z"
-   }
-  },
-  {
-   "id": "find:76452",
-   "employer": "Adventist Health",
-   "title": "RN, Cath Lab, Full-time, Day Shift",
-   "location": "Saint Helena, CA, United States",
-   "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76452",
-   "source": "adventist",
-   "kind": "posting",
-   "found_at": "2026-12-04T15:30:28Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false,
-   "screen": {
-    "new_grad_ok": true,
-    "experience_years_required": 0,
-    "experience_quote": "",
-    "behavioral_health": false,
-    "employment_type": "",
-    "work_city": "Saint Helena",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-04T15:32:17Z"
    }
   },
   {
@@ -850,6 +859,39 @@
    }
   },
   {
+   "id": "tracked:2026-12-stanford-medicine-aau-b2-days-r2661911",
+   "employer": "Stanford Health Care (Palo Alto, 300 Pasteur)",
+   "title": "Clinical Nurse (RN) - Medicine (AAU B2) - 0.9 FTE, 12-hr, Day Shift (R2661911)",
+   "location": "PALO ALTO, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2661911",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-02T15:30:14Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": null,
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "3 years of RN experience strongly preferred",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:11Z"
+   }
+  },
+  {
    "id": "find:R2662243",
    "employer": "stanford_health",
    "title": "Oncology Nurse Navigator (RN), Breast Oncology Cancer Center South Bay",
@@ -871,30 +913,6 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-02T15:33:06Z"
-   }
-  },
-  {
-   "id": "find:R2661911",
-   "employer": "stanford_health",
-   "title": "Clinical Nurse (RN) - Medicine (AAU B2) – 0.9 FTE, 12-hr, Day Shift",
-   "location": "PALO ALTO, California, United States of America",
-   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2661911",
-   "source": "stanford_health",
-   "kind": "posting",
-   "found_at": "2026-12-02T15:30:14Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false,
-   "screen": {
-    "new_grad_ok": false,
-    "experience_years_required": 0,
-    "experience_quote": "3 years of RN experience strongly preferred",
-    "behavioral_health": false,
-    "employment_type": "full-time",
-    "work_city": "PALO ALTO",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-02T15:33:11Z"
    }
   },
   {
@@ -39646,18 +39664,18 @@
   },
   {
    "id": "tracked:2026-watch-dsh-napa",
-   "employer": "DSH-Napa (state psychiatric hospital)",
-   "title": "RN (Safety) — WATCH",
+   "employer": "DSH-Napa, Napa State Hospital (state psychiatric hospital, Napa)",
+   "title": "Registered Nurse (Safety), Program Placement, multiple Permanent Full Time (CalCareers JC-519124)",
    "location": "",
-   "url": "https://www.dsh.ca.gov/Napa/jobs.html",
+   "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=519124",
    "source": "tracked",
    "kind": "posting",
    "found_at": null,
    "bh_tag": null,
    "tier": null,
    "tracked": true,
-   "close_at": null,
-   "close_source": "recurs_several_times_yearly",
+   "close_at": "2026-12-11T23:59:00-08:00",
+   "close_source": "Verified on the employer page text: CalCareers JobPosting.aspx?JobControlId=519124, read 2026-12-04: 'Final Filing Date: 12/11/2026' (time not stated; treat as start of 12/11, act by Thu 12/10)",
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [],
