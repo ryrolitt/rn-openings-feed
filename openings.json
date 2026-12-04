@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T16:41:10Z",
+ "generated_at": "2026-12-04T17:18:27Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -129,7 +129,7 @@
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [],
-   "last_seen_live": null,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null,
@@ -875,7 +875,7 @@
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [],
-   "last_seen_live": null,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null,
@@ -35800,29 +35800,17 @@
    "tracked": false
   },
   {
-   "id": "tracked:2026-auto-adventist-health-rn-part-time-regular-dayshift-telemetry-i-69021",
+   "id": "find:69021",
    "employer": "Adventist Health",
-   "title": "RN | Part Time Regular | Dayshift | Telemetry I (Saint Helena, CA, United States)",
+   "title": "RN | Part Time Regular | Dayshift | Telemetry I",
    "location": "Saint Helena, CA, United States",
    "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69021",
-   "source": "tracked",
+   "source": "adventist",
    "kind": "posting",
    "found_at": "2026-09-12T14:31:44Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
+   "tracked": false,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -39040,7 +39028,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-04T14:16:49Z"
+   "window_checked_at": "2026-12-04T17:17:14Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -41423,7 +41411,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -41707,30 +41695,6 @@
    "license_by": null,
    "required_docs": [
     "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-12-sfcjl-rn-f2-weekend-am-perdiem-4436290009",
-   "employer": "San Francisco Campus for Jewish Living",
-   "title": "Registered Nurse, On-Call/Per Diem, AM shifts on weekends, Unit F2 (Greenhouse 4436290009)",
-   "location": "",
-   "url": "https://job-boards.greenhouse.io/sanfranciscocampusforjewishliving/jobs/4436290009",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no close date on the employer page)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
     "resume"
    ],
    "last_seen_live": true,
