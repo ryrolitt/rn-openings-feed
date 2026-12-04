@@ -1,8 +1,45 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T15:40:18Z",
+ "generated_at": "2026-12-04T15:50:26Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:2252650",
+   "employer": "alameda_health",
+   "title": "Clinical Nurse II",
+   "location": "San Leandro, CA, United States",
+   "url": "https://alameda-health-system-careers.hctsportals.com/jobs/2252650-clinical-nurse-ii",
+   "source": "alameda_health",
+   "kind": "posting",
+   "found_at": "2026-12-04T15:45:32Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:2252612",
+   "employer": "alameda_health",
+   "title": "Clinical Nurse IV",
+   "location": "San Leandro, CA, United States",
+   "url": "https://alameda-health-system-careers.hctsportals.com/jobs/2252612-clinical-nurse-iv",
+   "source": "alameda_health",
+   "kind": "posting",
+   "found_at": "2026-12-04T15:45:32Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Minimum Experience: One year full-time, continuous experience as a Clinical Nurse III or three years experience as a Clinical Nurse II with AHS, or four years full-time, continuous experience in a large facility in the clinical area of application.",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "San Leandro",
+    "restricted_to_internal": true,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-04T15:45:35Z"
+   }
+  },
   {
    "id": "find:12445",
    "employer": "UCSF Health",
