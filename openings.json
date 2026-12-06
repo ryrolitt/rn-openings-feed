@@ -1,8 +1,164 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T03:17:43Z",
+ "generated_at": "2026-12-06T03:22:59Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:mon:75052b4b5c036a89bef4",
+   "employer": "Sutter Health Bay Area",
+   "title": "Staff Nurse I​/New Grad, Emergency Services",
+   "location": "",
+   "url": "https://www.learn4good.com/jobs/castro-valley/california/nursing/5684118348/e/",
+   "source": "monitors",
+   "kind": "announcement",
+   "found_at": "2026-12-06T03:22:39Z",
+   "bh_tag": false,
+   "tier": "A",
+   "tracked": false
+  },
+  {
+   "id": "find:12525",
+   "employer": "UCSF Health",
+   "title": "Registered Nurse - PACU (BCH - Oakland)",
+   "location": "Oakland, CA, United States",
+   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12525",
+   "source": "ucsf_oracle",
+   "kind": "posting",
+   "found_at": "2026-12-06T03:21:25Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:12517",
+   "employer": "UCSF Health",
+   "title": "Registered Nurse - Acute Med/Surg (Hyde Hospital)",
+   "location": "San Francisco, CA, United States",
+   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12517",
+   "source": "ucsf_oracle",
+   "kind": "posting",
+   "found_at": "2026-12-06T03:21:25Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:104190903472",
+   "employer": "dignity",
+   "title": "RN Emergency Services",
+   "location": "Redwood City, CA",
+   "url": "https://www.commonspirit.careers/job/redwood-city/rn-emergency-services/35300/104190903472",
+   "source": "dignity",
+   "kind": "posting",
+   "found_at": "2026-12-06T03:21:19Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:104190903632",
+   "employer": "dignity",
+   "title": "RN Cardiac Services",
+   "location": "Redwood City, CA",
+   "url": "https://www.commonspirit.careers/job/redwood-city/rn-cardiac-services/35300/104190903632",
+   "source": "dignity",
+   "kind": "posting",
+   "found_at": "2026-12-06T03:21:19Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:104190903584",
+   "employer": "dignity",
+   "title": "RN Cardiac Cath Services",
+   "location": "Redwood City, CA",
+   "url": "https://www.commonspirit.careers/job/redwood-city/rn-cardiac-cath-services/35300/104190903584",
+   "source": "dignity",
+   "kind": "posting",
+   "found_at": "2026-12-06T03:21:19Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:104190903424",
+   "employer": "dignity",
+   "title": "RN Cardiac Cath Services",
+   "location": "Redwood City, CA",
+   "url": "https://www.commonspirit.careers/job/redwood-city/rn-cardiac-cath-services/35300/104190903424",
+   "source": "dignity",
+   "kind": "posting",
+   "found_at": "2026-12-06T03:21:19Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:104194439504",
+   "employer": "dignity",
+   "title": "RN Cardiac Rehab Per Diem",
+   "location": "Redwood City, CA",
+   "url": "https://www.commonspirit.careers/job/redwood-city/rn-cardiac-rehab-per-diem/35300/104194439504",
+   "source": "dignity",
+   "kind": "posting",
+   "found_at": "2026-12-06T03:21:19Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:5556658",
+   "employer": "santaclara",
+   "title": "Per Diem Clinical Nurse - Labor and Delivery",
+   "location": "Throughout the County of Santa Clara, CA",
+   "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5556658/per-diem-clinical-nurse-labor-and-delivery",
+   "source": "neogov_bay_area",
+   "kind": "posting",
+   "found_at": "2026-12-06T03:21:00Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:R-148683",
+   "employer": "sutter",
+   "title": "Team RN, Hospice, PM Shift",
+   "location": "Saratoga, California, United States of America",
+   "url": "https://jobs.sutterhealth.org/us/en/job/R-148683",
+   "source": "sutter",
+   "kind": "posting",
+   "found_at": "2026-12-06T03:20:53Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:R-148165",
+   "employer": "sutter",
+   "title": "Case Manager, Registered Nurse",
+   "location": "Burlingame, California, United States of America",
+   "url": "https://jobs.sutterhealth.org/us/en/job/R-148165",
+   "source": "sutter",
+   "kind": "posting",
+   "found_at": "2026-12-06T03:20:53Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:R-147429",
+   "employer": "sutter",
+   "title": "Staff Nurse II, Neonatal ICU",
+   "location": "San Francisco, California, United States of America",
+   "url": "https://jobs.sutterhealth.org/us/en/job/R-147429",
+   "source": "sutter",
+   "kind": "posting",
+   "found_at": "2026-12-06T03:20:53Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
   {
    "id": "find:2252650",
    "employer": "alameda_health",
@@ -717,28 +873,17 @@
    "tracked": false
   },
   {
-   "id": "tracked:2026-12-adventist-st-helena-surgery-perdiem-73935",
-   "employer": "Adventist Health St. Helena",
-   "title": "RN, Per Diem, Dayshift, Surgery (Oracle 73935)",
+   "id": "find:73935",
+   "employer": "Adventist Health",
+   "title": "RN, Per Diem, Dayshift, Surgery",
    "location": "Saint Helena, CA, United States",
    "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73935",
-   "source": "tracked",
+   "source": "adventist",
    "kind": "posting",
    "found_at": "2026-12-02T15:30:29Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (ExternalPostedEndDate null on Oracle 12/2)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
+   "tracked": false,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -821,41 +966,6 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-02T15:33:01Z"
-   }
-  },
-  {
-   "id": "tracked:2026-12-stanford-inpatient-psych-aau-h2-r2661846",
-   "employer": "Stanford Health Care (Palo Alto, 300 Pasteur)",
-   "title": "Clinical Nurse (RN) - Inpatient Psychiatry (AAU H2) - 0.90 FTE, 12-hr, Day Shift (R2661846)",
-   "location": "PALO ALTO, California, United States of America",
-   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2661846",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": "2026-12-02T15:30:14Z",
-   "bh_tag": true,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no close date on the employer page)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
-   "screen": {
-    "new_grad_ok": false,
-    "experience_years_required": 1,
-    "experience_quote": "1 year of RN experience in an acute Behavioral Health setting required, 2 years strongly preferred",
-    "behavioral_health": true,
-    "employment_type": "Full-time",
-    "work_city": "PALO ALTO",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-02T15:33:28Z"
    }
   },
   {
@@ -961,6 +1071,30 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-02T15:33:23Z"
+   }
+  },
+  {
+   "id": "find:R2661846",
+   "employer": "stanford_health",
+   "title": "Clinical Nurse (RN) - Inpatient Psychiatry (AAU H2) - 0.90 FTE, 12-hr, Day Shift",
+   "location": "PALO ALTO, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2661846",
+   "source": "stanford_health",
+   "kind": "posting",
+   "found_at": "2026-12-02T15:30:14Z",
+   "bh_tag": true,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "1 year of RN experience in an acute Behavioral Health setting required, 2 years strongly preferred",
+    "behavioral_health": true,
+    "employment_type": "Full-time",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-02T15:33:28Z"
    }
   },
   {
@@ -19858,7 +19992,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-04T15:16:57Z",
+   "window_checked_at": "2026-12-06T03:20:39Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -26787,42 +26921,6 @@
    }
   },
   {
-   "id": "tracked:2026-auto-adventist-health-rn-surgery-full-time-variable-shift-61943",
-   "employer": "Adventist Health",
-   "title": "RN Surgery - Full Time, Variable Shift (Saint Helena, CA, United States)",
-   "location": "Saint Helena, CA, United States",
-   "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/61943",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": "2026-10-05T19:17:19Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
-   "screen": {
-    "new_grad_ok": true,
-    "experience_years_required": 0,
-    "experience_quote": "",
-    "behavioral_health": false,
-    "employment_type": "Full time, variable shift",
-    "work_city": "Saint Helena",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-10-06T00:25:21Z"
-   }
-  },
-  {
    "id": "tracked:2026-auto-adventist-health-rn-part-time-regular-dayshift-telemetry-1-64428",
    "employer": "Adventist Health",
    "title": "RN | Part Time Regular | Dayshift | Telemetry 1 (Saint Helena, CA, United States)",
@@ -26900,6 +26998,30 @@
     "experience_quote": "Acute care facility experience: Preferred",
     "behavioral_health": false,
     "employment_type": "Full time, night shift",
+    "work_city": "Saint Helena",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-10-06T00:25:21Z"
+   }
+  },
+  {
+   "id": "find:61943",
+   "employer": "Adventist Health",
+   "title": "RN Surgery - Full Time, Variable Shift",
+   "location": "Saint Helena, CA, United States",
+   "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/61943",
+   "source": "adventist",
+   "kind": "posting",
+   "found_at": "2026-10-05T19:17:19Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Full time, variable shift",
     "work_city": "Saint Helena",
     "restricted_to_internal": false,
     "deadline_verbatim": "",
@@ -36208,7 +36330,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-04T15:16:55Z",
+   "window_checked_at": "2026-12-06T03:20:37Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -36241,7 +36363,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-04T15:16:57Z",
+   "window_checked_at": "2026-12-06T03:20:39Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -36274,7 +36396,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-04T15:16:59Z",
+   "window_checked_at": "2026-12-06T03:20:41Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -39028,7 +39150,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-04T17:17:14Z"
+   "window_checked_at": "2026-12-06T03:20:37Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -39476,7 +39598,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-04T15:16:54Z"
+   "window_checked_at": "2026-12-06T03:20:37Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
@@ -39692,7 +39814,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-04T15:16:55Z"
+   "window_checked_at": "2026-12-06T03:20:37Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
@@ -40044,7 +40166,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-04T15:16:56Z"
+   "window_checked_at": "2026-12-06T03:20:39Z"
   },
   {
    "id": "tracked:2026-kaiser-ncal-recruiter-kaylee-everson",
@@ -40883,7 +41005,7 @@
    "required_docs": [
     "resume"
    ],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -40988,7 +41110,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-04T15:16:57Z"
+   "window_checked_at": "2026-12-06T03:20:40Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
@@ -41411,7 +41533,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": true,
+   "last_seen_live": false,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -41603,7 +41725,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-04T15:16:57Z"
+   "window_checked_at": "2026-12-06T03:20:40Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -41625,7 +41747,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-04T15:16:58Z"
+   "window_checked_at": "2026-12-06T03:20:40Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
