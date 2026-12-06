@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T15:16:43Z",
+ "generated_at": "2026-12-06T16:38:30Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -42065,6 +42065,56 @@
     "resume"
    ],
    "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-chinese-hospital-ed-rn-12780",
+   "employer": "Chinese Hospital (San Francisco, Chinatown)",
+   "title": "Registered Nurse, Emergency Services, Full Time (.8 FTE), req 12780",
+   "location": "",
+   "url": "https://chinesehospital-sf.org/job/rned/",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": null,
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume",
+    "cover letter"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-chinese-hospital-medsurg-nights-rn-12781",
+   "employer": "Chinese Hospital (San Francisco, Chinatown)",
+   "title": "Registered Nurse, Medical Surgical, Full Time (1.0 FTE) Nights, req 12781",
+   "location": "",
+   "url": "https://chinesehospital-sf.org/job/rnmedsurg/",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": null,
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume",
+    "cover letter"
+   ],
+   "last_seen_live": null,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
