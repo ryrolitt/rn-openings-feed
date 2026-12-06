@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T17:18:27Z",
+ "generated_at": "2026-12-06T03:17:43Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -39662,8 +39662,8 @@
    "bh_tag": null,
    "tier": null,
    "tracked": true,
-   "close_at": "2026-12-11T23:59:00-08:00",
-   "close_source": "Verified on the employer page text: CalCareers JobPosting.aspx?JobControlId=519124, read 2026-12-04: 'Final Filing Date: 12/11/2026' (time not stated; treat as start of 12/11, act by Thu 12/10)",
+   "close_at": "2026-12-14T00:00:00-08:00",
+   "close_source": "Verified on the employer page text: CalCareers JobPosting.aspx?JobControlId=519124, read 2026-12-05 08:50 PT: 'Final Filing Date: 12/14/2026' (time not stated; treat as start of 12/14, act by Sun 12/13). Was 'Final Filing Date: 12/11/2026' on 12/4.",
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [],
