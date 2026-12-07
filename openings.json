@@ -1,8 +1,45 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T15:18:03Z",
+ "generated_at": "2026-12-07T15:33:11Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:ga:36416fccd0918d383211",
+   "employer": "Ucsf Health New Nurse Residency",
+   "title": "New grad RN residency window, Ucsf Health New Nurse Residency: No RN Experience Yet? Make Your Clinicals and Jobs Count. [pointer: verify on the hospital's page",
+   "location": "Bay Area, CA",
+   "url": "https://nursegradalert.com/programs/ucsf-health-new-nurse-residency#no-rn-experience-yet-make-your-clinicals-and-jobs-count",
+   "source": "gmail_alerts",
+   "kind": "announcement",
+   "found_at": "2026-12-07T15:31:08Z",
+   "bh_tag": false,
+   "tier": "A",
+   "tracked": false
+  },
+  {
+   "id": "find:R2661959",
+   "employer": "stanford_health",
+   "title": "Clinical Nurse (RN), Emergency Department Peds - 12HR Nights .90",
+   "location": "PALO ALTO, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2661959",
+   "source": "stanford_health",
+   "kind": "posting",
+   "found_at": "2026-12-07T15:30:09Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One (1) year Pediatric Emergency nursing experience required",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "Palo Alto",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-07T15:31:40Z"
+   }
+  },
   {
    "id": "find:mon:75052b4b5c036a89bef4",
    "employer": "Sutter Health Bay Area",
