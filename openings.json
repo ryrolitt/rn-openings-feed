@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T04:17:15Z",
+ "generated_at": "2026-12-07T05:17:42Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -20113,7 +20113,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-07T01:16:44Z",
+   "window_checked_at": "2026-12-07T05:16:23Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -36451,7 +36451,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-07T01:16:43Z",
+   "window_checked_at": "2026-12-07T05:16:22Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -36484,7 +36484,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-07T01:16:45Z",
+   "window_checked_at": "2026-12-07T05:16:24Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -36517,7 +36517,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-07T01:16:47Z",
+   "window_checked_at": "2026-12-07T05:16:26Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -39271,7 +39271,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-07T02:16:16Z"
+   "window_checked_at": "2026-12-07T05:16:21Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -39719,7 +39719,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-07T01:16:43Z"
+   "window_checked_at": "2026-12-07T05:16:21Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
@@ -39935,7 +39935,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-07T01:16:43Z"
+   "window_checked_at": "2026-12-07T05:16:22Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
@@ -40287,7 +40287,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-07T01:16:44Z"
+   "window_checked_at": "2026-12-07T05:16:23Z"
   },
   {
    "id": "tracked:2026-kaiser-ncal-recruiter-kaylee-everson",
@@ -41231,7 +41231,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-07T01:16:45Z"
+   "window_checked_at": "2026-12-07T05:16:24Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
@@ -41654,7 +41654,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -41846,7 +41846,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-07T01:16:45Z"
+   "window_checked_at": "2026-12-07T05:16:24Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -41868,7 +41868,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-07T01:16:46Z"
+   "window_checked_at": "2026-12-07T05:16:25Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
