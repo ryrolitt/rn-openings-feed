@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T16:18:29Z",
+ "generated_at": "2026-12-07T18:19:30Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -40626,31 +40626,6 @@
    "window_checked_at": null
   },
   {
-   "id": "tracked:2026-telecare-willow-rock-acute-rn-supervisor-pm-acute031073",
-   "employer": "Telecare Corporation - Willow Rock (San Leandro; adolescent PHF)",
-   "title": "Acute RN Supervisor (PM shift) - Mental Health 169, 0.8 FTE Sat-Tue 3:00-11:30 PM (req ACUTE031073)",
-   "location": "",
-   "url": "https://recruiting2.ultipro.com/TEL1006/JobBoard/2fcbb6f4-e717-17cb-9327-3dd87a55b08d/OpportunityDetail?opportunityId=730a3806-cb13-4827-a5e8-5d2cfb3d4b2f",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (posting has no close date; verify on posting)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
    "id": "tracked:2026-va-santa-rosa-specialty-care-rn-890092000",
    "employer": "VA San Francisco HCS (Santa Rosa VA Outpatient Clinic)",
    "title": "Specialty Care Registered Nurse - North Santa Rosa (USAJobs 890092000)",
@@ -41163,7 +41138,7 @@
    "required_docs": [
     "resume"
    ],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -41691,7 +41666,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": true,
+   "last_seen_live": false,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
