@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T16:24:27Z",
+ "generated_at": "2026-12-08T16:51:08Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -42518,6 +42518,52 @@
     "cover_letter",
     "resume"
    ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-seneca-welcoming-center-crisis-nurse-crisi002300",
+   "employer": "Seneca Family of Agencies (Welcoming Center, San Jose)",
+   "title": "Crisis Nurse - Per Diem, Welcoming Center youth receiving center (UKG CRISI002300)",
+   "location": "",
+   "url": "https://recruiting2.ultipro.com/SEN1004SFOA/JobBoard/e85807a6-557f-4b7f-b252-ea8bae0291e9/OpportunityDetail?opportunityId=e05dc59d-848e-4e0f-a96f-7f8d116bf487",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no close date on the employer page)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume"
+   ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-va-martinez-urgent-care-rn-895617200",
+   "employer": "VA Northern California (Martinez)",
+   "title": "Registered Nurse (Urgent Care), USAJobs 895617200",
+   "location": "",
+   "url": "https://www.usajobs.gov/job/895617200",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "USAJobs 895617200: 'This job will close when we have received 50 applications which may be sooner than the closing date.'",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [],
    "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
