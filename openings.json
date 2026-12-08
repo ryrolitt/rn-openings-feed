@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T16:51:08Z",
+ "generated_at": "2026-12-08T16:51:36Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -42564,6 +42564,30 @@
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-abode-nurse-case-manager-san-leandro-nurse004546",
+   "employer": "Abode (San Leandro)",
+   "title": "Nurse Case Manager, ACT model (UKG NURSE004546)",
+   "location": "",
+   "url": "https://recruiting2.ultipro.com/ABO1000ADOBS/JobBoard/7b4420f6-af87-4029-bd5c-dcff25afdebb/OpportunityDetail?opportunityId=bab2be60-2e5e-40ad-a82e-bce285f0ac23",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no close date on the employer page)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume"
+   ],
    "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
