@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T17:23:57Z",
+ "generated_at": "2026-12-09T17:28:16Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -42418,7 +42418,10 @@
    "close_source": null,
    "date_verified_at": null,
    "license_by": null,
-   "required_docs": [],
+   "required_docs": [
+    "resume",
+    "cover_letter"
+   ],
    "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
@@ -42759,7 +42762,8 @@
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
-    "resume"
+    "resume",
+    "cover_letter"
    ],
    "last_seen_live": true,
    "new_grad_window": false,
