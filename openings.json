@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T19:24:44Z",
+ "generated_at": "2026-12-09T20:20:18Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -24616,28 +24616,6 @@
    }
   },
   {
-   "id": "tracked:2026-turn-santa-clara-act-rn-4755",
-   "employer": "TURN Behavioral Health Services (formerly Mental Health Systems), Santa Clara ACT, San Jose 95113",
-   "title": "Registered Nurse RN - Santa Clara ACT (ADP req 4897, reposted 10/13 from 4755, FT)",
-   "location": "",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=735ca712-34c0-480d-937b-5bec75edc11e&ccId=19000101_000001&type=MP&lang=en_US",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": "2026-10-09T15:42:14.155991+00:00",
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "no close date on TURN's ADP posting (rolling)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
    "id": "find:mon:6dbf1f6552784f38e29f",
    "employer": "Alameda Health System",
    "title": "Alameda Health System Jobs | Connect with Diversity-Focused Employers",
@@ -41724,7 +41702,7 @@
    "required_docs": [
     "resume"
    ],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
