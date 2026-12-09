@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T15:38:06Z",
+ "generated_at": "2026-12-09T17:23:57Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -161,17 +161,29 @@
    }
   },
   {
-   "id": "find:R2662020",
-   "employer": "stanford_health",
-   "title": "CLINICAL NURSE II- Immunology Clinic- FT Day (8 hour)",
+   "id": "tracked:2026-12-stanford-cn2-immunology-clinic-r2662020",
+   "employer": "Stanford Health Care (Palo Alto, Blake Wilbur)",
+   "title": "Clinical Nurse II - Immunology Clinic - FT Day (8 hour) (R2662020)",
    "location": "PALO ALTO, California, United States of America",
    "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662020",
-   "source": "stanford_health",
+   "source": "tracked",
    "kind": "posting",
    "found_at": "2026-12-09T15:30:09Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no close date on the posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -42795,6 +42807,28 @@
    "required_docs": [
     "resume"
    ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-va-palo-alto-msicu-rn-895803000",
+   "employer": "VA Palo Alto Health Care System",
+   "title": "RN - Medical Surgical Intensive Care Unit, USAJobs 895803000",
+   "location": "",
+   "url": "https://www.usajobs.gov/job/895803000",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "not recorded: SKIP by default; the announcement closes at 50 applications",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [],
    "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
