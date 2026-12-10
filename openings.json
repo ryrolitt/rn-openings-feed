@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T16:16:17Z",
+ "generated_at": "2026-12-10T18:08:40Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -41739,31 +41739,6 @@
    "window_checked_at": null
   },
   {
-   "id": "tracked:2026-auto-sacramento-behavioral-healthcare-hospital-inpatient-psychiat-9135b0f1",
-   "employer": "Sacramento Behavioral Healthcare Hospital",
-   "title": "Inpatient Psychiatric Registered Nurse (Santa Rosa) (Nursing) (Santa Rosa, CA)",
-   "location": "",
-   "url": "https://apply.workable.com/northern-california-behavioral-health-system/j/7DD662279E/",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
    "id": "tracked:2026-auto-commonspirit-health-national-resident-rn-0e6db200",
    "employer": "CommonSpirit Health",
    "title": "National Resident RN (Santa Cruz, CA)",
@@ -43035,6 +43010,56 @@
    "tracked": true,
    "close_at": null,
    "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-john-muir-bhc-psych-perdiem-jr0018107",
+   "employer": "John Muir Health (Behavioral Health Center, Concord)",
+   "title": "RN - BHC Psychiatric Services - Inpatient - Per Diem - 8 Hour - Variable shift (JR0018107, posted 12/9)",
+   "location": "",
+   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Psychiatric-Services---Inpatient---Per-Diem---8-Hour---Variable-shift_JR0018107",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no close date on the posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-ahmc-seton-ed-staff-nurse-i-nights-req29812",
+   "employer": "AHMC Seton Medical Center (Daly City)",
+   "title": "STAFF NURSE I, Emergency Services, Regular Full-Time, Nights (iCIMS req29812; twin req29813)",
+   "location": "",
+   "url": "https://careers-ahmchealth.icims.com/jobs/29812/staff-nurse-i/job",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no close date on the posting)",
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
