@@ -1,8 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T15:20:22Z",
+ "generated_at": "2026-12-13T15:39:15Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:R2662250",
+   "employer": "stanford_health",
+   "title": "Clinical Nurse (RN), Emergency Department Peds - 12HR Days .90",
+   "location": "PALO ALTO, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662250",
+   "source": "stanford_health",
+   "kind": "posting",
+   "found_at": "2026-12-13T15:30:14Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One (1) year Pediatric Emergency nursing experience required",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "palo alto",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-13T15:31:57Z"
+   }
+  },
   {
    "id": "find:ga:5428dccba1de1943483e",
    "employer": "El Camino Health",
