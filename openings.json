@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T09:21:29Z",
+ "generated_at": "2026-12-15T11:17:10Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -41126,7 +41126,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-15T08:16:14Z"
+   "window_checked_at": "2026-12-15T11:16:16Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -41574,7 +41574,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-15T08:16:14Z"
+   "window_checked_at": "2026-12-15T11:16:16Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
