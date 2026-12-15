@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T15:34:00Z",
+ "generated_at": "2026-12-15T15:39:08Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -27,7 +27,18 @@
    "found_at": "2026-12-15T15:30:51Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 5,
+    "experience_quote": "Minimum of five (5) years RN experience",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:31:43Z"
+   }
   },
   {
    "id": "find:12162",
@@ -40,7 +51,18 @@
    "found_at": "2026-12-15T15:30:51Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 5,
+    "experience_quote": "Minimum of five (5) years RN experience",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:31:48Z"
+   }
   },
   {
    "id": "find:12402",
@@ -53,20 +75,54 @@
    "found_at": "2026-12-15T15:30:51Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 5,
+    "experience_quote": "Minimum of five (5) years RN experience",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:31:48Z"
+   }
   },
   {
-   "id": "find:76929",
+   "id": "tracked:2026-auto-adventist-health-rn-part-time-night-shift-76929",
    "employer": "Adventist Health",
-   "title": "RN, Part Time, Night Shift",
+   "title": "RN, Part Time, Night Shift (Vallejo, CA, United States)",
    "location": "Vallejo, CA, United States",
    "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76929",
-   "source": "adventist",
+   "source": "tracked",
    "kind": "posting",
    "found_at": "2026-12-15T15:30:37Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": true,
+    "employment_type": "Part Time",
+    "work_city": "Vallejo",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:31:49Z"
+   }
   },
   {
    "id": "find:R-144474",
@@ -79,7 +135,18 @@
    "found_at": "2026-12-15T15:30:24Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: Two years recent relevant experience",
+    "behavioral_health": false,
+    "employment_type": "Full Time",
+    "work_city": "Mountain View",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:31:53Z"
+   }
   },
   {
    "id": "find:R-148553",
@@ -92,7 +159,18 @@
    "found_at": "2026-12-15T15:30:24Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: Two years recent relevant experience",
+    "behavioral_health": false,
+    "employment_type": "Full Time",
+    "work_city": "Santa Clara",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:31:56Z"
+   }
   },
   {
    "id": "find:R-136114",
@@ -105,7 +183,18 @@
    "found_at": "2026-12-15T15:30:24Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years of recent relevant experience as an RN in ICU Setting",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:31:59Z"
+   }
   },
   {
    "id": "find:R-144571",
@@ -118,7 +207,18 @@
    "found_at": "2026-12-15T15:30:24Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years of recent relevant experience.",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:05Z"
+   }
   },
   {
    "id": "find:R-147380",
@@ -131,7 +231,18 @@
    "found_at": "2026-12-15T15:30:24Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:13Z"
+   }
   },
   {
    "id": "find:R-148358",
@@ -144,7 +255,18 @@
    "found_at": "2026-12-15T15:30:24Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: Two years recent relevant experience",
+    "behavioral_health": false,
+    "employment_type": "Full Time",
+    "work_city": "Mountain View",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:14Z"
+   }
   },
   {
    "id": "find:R-148751",
@@ -157,7 +279,18 @@
    "found_at": "2026-12-15T15:30:24Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 3,
+    "experience_quote": "Minimum of three (3) years in acute medical/surgical/ED/ or critical care nursing area required.",
+    "behavioral_health": false,
+    "employment_type": "Per Diem",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:17Z"
+   }
   },
   {
    "id": "find:R-148720",
@@ -170,7 +303,18 @@
    "found_at": "2026-12-15T15:30:24Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 3,
+    "experience_quote": "Minimum of three (3) years in acute medical/surgical/ED/ or critical care nursing area required",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:23Z"
+   }
   },
   {
    "id": "find:R2662198",
@@ -183,7 +327,18 @@
    "found_at": "2026-12-15T15:30:23Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "2 years of RN experience in an acute care setting required.",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "Palo Alto",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:29Z"
+   }
   },
   {
    "id": "find:R2662237",
@@ -196,7 +351,18 @@
    "found_at": "2026-12-15T15:30:23Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "1 year of RN experience required.",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "Redwood City",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:30Z"
+   }
   },
   {
    "id": "find:R2662424",
@@ -209,7 +375,18 @@
    "found_at": "2026-12-15T15:30:23Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "FT",
+    "work_city": "EMERYVILLE",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:35Z"
+   }
   },
   {
    "id": "find:104633316448",
@@ -222,7 +399,18 @@
    "found_at": "2026-12-15T15:30:20Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Basic Qualifications: Experience 1 year recent experience (within the last 3 years) in an IVF or REI center.",
+    "behavioral_health": false,
+    "employment_type": "Part-time",
+    "work_city": "Fremont",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:38Z"
+   }
   },
   {
    "id": "find:104616754512",
@@ -261,7 +449,90 @@
    "found_at": "2026-12-15T15:30:20Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One year recent (within the last three years) experience as a Registered Nurse in the Emergency Department",
+    "behavioral_health": false,
+    "employment_type": "Part-time",
+    "work_city": "San Leandro",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:51Z"
+   }
+  },
+  {
+   "id": "tracked:2026-auto-providence-rn-resident-7820-srmh-multiple-specialties-feb-20-474860",
+   "employer": "Providence",
+   "title": "RN Resident - 7820 SRMH Multiple Specialties - Feb 2027 (Santa Rosa, CA)",
+   "location": "Santa Rosa, CA",
+   "url": "https://providence.jobs/santa-rosa-ca/rn-resident-7820-srmh-multiple-specialties-feb-2027/DAD08122D78F4EE7B27F329CD1BE7586/job/",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-15T15:30:16Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "Santa Rosa",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:33:03Z"
+   }
+  },
+  {
+   "id": "tracked:2026-auto-providence-rn-resident-7821-pv-multiple-specialties-feb-2027-475623",
+   "employer": "Providence",
+   "title": "RN Resident - 7821 PV Multiple Specialties - Feb 2027 (Petaluma, CA)",
+   "location": "Petaluma, CA",
+   "url": "https://providence.jobs/petaluma-ca/rn-resident-7821-pv-multiple-specialties-feb-2027/9F0353F2FF9848DEBAB3DB54A44F7E6E/job/",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-15T15:30:16Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "Petaluma",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:33:10Z"
+   }
   },
   {
    "id": "find:896651800",
@@ -290,19 +561,6 @@
    "tracked": false
   },
   {
-   "id": "find:474860",
-   "employer": "Providence",
-   "title": "RN Resident - 7820 SRMH Multiple Specialties - Feb 2027",
-   "location": "Santa Rosa, CA",
-   "url": "https://providence.jobs/santa-rosa-ca/rn-resident-7820-srmh-multiple-specialties-feb-2027/DAD08122D78F4EE7B27F329CD1BE7586/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-12-15T15:30:16Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
    "id": "find:474926",
    "employer": "Providence",
    "title": "RN Resident - 7821 HH Med Surg - Feb 2027",
@@ -313,20 +571,18 @@
    "found_at": "2026-12-15T15:30:16Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:475623",
-   "employer": "Providence",
-   "title": "RN Resident - 7821 PV Multiple Specialties - Feb 2027",
-   "location": "Petaluma, CA",
-   "url": "https://providence.jobs/petaluma-ca/rn-resident-7821-pv-multiple-specialties-feb-2027/9F0353F2FF9848DEBAB3DB54A44F7E6E/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-12-15T15:30:16Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "Healdsburg",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:33:07Z"
+   }
   },
   {
    "id": "find:104591579776",
