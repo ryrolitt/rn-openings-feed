@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T15:39:08Z",
+ "generated_at": "2026-12-15T16:19:26Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -108,7 +108,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": null,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null,
@@ -482,7 +482,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": null,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null,
@@ -518,7 +518,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": null,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null,
@@ -42371,7 +42371,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-15T13:16:22Z"
+   "window_checked_at": "2026-12-15T16:16:37Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
