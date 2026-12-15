@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T08:21:06Z",
+ "generated_at": "2026-12-15T09:21:29Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -41790,7 +41790,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-15T04:17:06Z"
+   "window_checked_at": "2026-12-15T09:17:34Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
