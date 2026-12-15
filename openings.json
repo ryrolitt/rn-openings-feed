@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T16:19:26Z",
+ "generated_at": "2026-12-15T16:39:17Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -100,8 +100,8 @@
    "bh_tag": false,
    "tier": null,
    "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "close_at": "2026-12-19T07:02:00-08:00",
+   "close_source": "Adventist Oracle HCM recruitingCEJobRequisitionDetails ById 76929 (CX_1), field ExternalPostedEndDate '2026-12-19T15:02:00+00:00', read 2026-12-15 08:37 PT",
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
@@ -122,6 +122,39 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-15T15:31:49Z"
+   }
+  },
+  {
+   "id": "tracked:2026-12-sutter-cpmc-mission-bernal-medsurg-tele-ortho-r147380",
+   "employer": "Sutter CPMC Mission Bernal (San Francisco)",
+   "title": "Staff Nurse II, Medical Surgical Telemetry Orthopedics (req R-147380)",
+   "location": "San Francisco, California, United States of America",
+   "url": "https://jobs.sutterhealth.org/us/en/job/R-147380",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-15T15:30:24Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": null,
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:13Z"
    }
   },
   {
@@ -221,30 +254,6 @@
    }
   },
   {
-   "id": "find:R-147380",
-   "employer": "sutter",
-   "title": "Staff Nurse II, Medical Surgical Telemetry Orthopedics",
-   "location": "San Francisco, California, United States of America",
-   "url": "https://jobs.sutterhealth.org/us/en/job/R-147380",
-   "source": "sutter",
-   "kind": "posting",
-   "found_at": "2026-12-15T15:30:24Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false,
-   "screen": {
-    "new_grad_ok": true,
-    "experience_years_required": 0,
-    "experience_quote": "",
-    "behavioral_health": false,
-    "employment_type": "Part Time",
-    "work_city": "San Francisco",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-15T15:32:13Z"
-   }
-  },
-  {
    "id": "find:R-148358",
    "employer": "sutter",
    "title": "Ambulatory Services Nurse II, Admissions PreOP",
@@ -317,6 +326,39 @@
    }
   },
   {
+   "id": "tracked:2026-12-stanford-cn2-kidney-clinic-emeryville-r2662424",
+   "employer": "Stanford Health Care (Emeryville)",
+   "title": "Clinical Nurse II - Kidney Clinic (Emeryville), FT 8h Days (req R2662424)",
+   "location": "EMERYVILLE, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662424",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-15T15:30:23Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": null,
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "FT",
+    "work_city": "EMERYVILLE",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:35Z"
+   }
+  },
+  {
    "id": "find:R2662198",
    "employer": "stanford_health",
    "title": "Clinical Nurse (RN) - Neurosurgery (AAU L6) - 0.9 FTE, 12-HR, Night Shift",
@@ -362,30 +404,6 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-15T15:32:30Z"
-   }
-  },
-  {
-   "id": "find:R2662424",
-   "employer": "stanford_health",
-   "title": "Clinical Nurse II - Kidney Clinic (Emeryville)- FT (8 Hours) Day",
-   "location": "EMERYVILLE, California, United States of America",
-   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662424",
-   "source": "stanford_health",
-   "kind": "posting",
-   "found_at": "2026-12-15T15:30:23Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false,
-   "screen": {
-    "new_grad_ok": true,
-    "experience_years_required": 0,
-    "experience_quote": "",
-    "behavioral_health": false,
-    "employment_type": "FT",
-    "work_city": "EMERYVILLE",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-15T15:32:35Z"
    }
   },
   {
