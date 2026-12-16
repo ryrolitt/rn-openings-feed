@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T06:22:01Z",
+ "generated_at": "2026-12-16T07:09:40Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -44871,6 +44871,34 @@
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-northbay-rn-residency-cn1-6074",
+   "employer": "NorthBay Health (NorthBay Medical Center, Fairfield)",
+   "title": "Clinical Nurse I - RN Residency Program (req 6074, cohort 3/15/2027)",
+   "location": "",
+   "url": "https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6074",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": "2026-12-20T23:59:00-08:00",
+   "close_source": "NorthBay Oracle HCM recruitingCEJobRequisitionDetails ById 6074 (erou, CX_1), description read 2026-12-15 23:12 PT: 'Applications must be submitted by 11:59pm on 12/20/2026 for consideration'",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume with clinical rotations (facility, unit, hours)",
+    "certifications",
+    "unofficial transcript",
+    "letter of recommendation from faculty or preceptor",
+    "letter of interest if wanting ICU/ED/WCS"
+   ],
    "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
