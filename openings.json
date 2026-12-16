@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T15:34:22Z",
+ "generated_at": "2026-12-16T15:39:30Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -27,7 +27,18 @@
    "found_at": "2026-12-16T15:30:52Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "A minimum of one year of recent acute care experience as a Registered Nurse",
+    "behavioral_health": false,
+    "employment_type": "Full time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:32:01Z"
+   }
   },
   {
    "id": "find:12470",
@@ -40,7 +51,18 @@
    "found_at": "2026-12-16T15:30:52Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 5,
+    "experience_quote": "Five (5) or more years of recent RN fetal medicine or clinical neonatal intensive card or high -risk perinatal experience",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:32:07Z"
+   }
   },
   {
    "id": "find:12778",
@@ -53,7 +75,18 @@
    "found_at": "2026-12-16T15:30:52Z",
    "bh_tag": true,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Minimum of 1 year of recent inpatient hospital experience as a registered nurse",
+    "behavioral_health": true,
+    "employment_type": "",
+    "work_city": "",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:32:12Z"
+   }
   },
   {
    "id": "find:12691",
@@ -66,7 +99,18 @@
    "found_at": "2026-12-16T15:30:52Z",
    "bh_tag": true,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Minimum of 1 year of recent inpatient hospital experience as a registered nurse",
+    "behavioral_health": true,
+    "employment_type": "per diem",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:32:17Z"
+   }
   },
   {
    "id": "find:12788",
@@ -79,7 +123,18 @@
    "found_at": "2026-12-16T15:30:52Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "Recent experience in case management, utilization review or discharge planning.",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:32:24Z"
+   }
   },
   {
    "id": "tracked:2026-12-northbay-rn-residency-cn1-6074",
@@ -107,7 +162,18 @@
    "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
-   "window_checked_at": null
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "Fairfield",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "Applications must be submitted by 11:59pm on 12/20/2026 for consideration",
+    "checked_at": "2026-12-16T15:32:30Z"
+   }
   },
   {
    "id": "find:2256413",
@@ -146,7 +212,18 @@
    "found_at": "2026-12-16T15:30:17Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Minimum one year of current experience in area of specialty Required",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "Oakland",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:32:45Z"
+   }
   },
   {
    "id": "find:R-148895",
@@ -159,7 +236,18 @@
    "found_at": "2026-12-16T15:30:17Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years of recent relevant experience.",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:32:48Z"
+   }
   },
   {
    "id": "find:R-148961",
@@ -172,7 +260,18 @@
    "found_at": "2026-12-16T15:30:17Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years of recent relevant experience.",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:32:53Z"
+   }
   },
   {
    "id": "find:R-143364",
@@ -185,7 +284,18 @@
    "found_at": "2026-12-16T15:30:17Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years recent relevant experience",
+    "behavioral_health": false,
+    "employment_type": "Full Time",
+    "work_city": "Oakland",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:32:56Z"
+   }
   },
   {
    "id": "find:R-149872",
@@ -198,7 +308,18 @@
    "found_at": "2026-12-16T15:30:17Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years recent relevant experience",
+    "behavioral_health": false,
+    "employment_type": "Per Diem",
+    "work_city": "Santa Rosa",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:33:00Z"
+   }
   },
   {
    "id": "find:R-148350",
@@ -211,7 +332,18 @@
    "found_at": "2026-12-16T15:30:17Z",
    "bh_tag": true,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years of recent experience working in an inpatient behavioral health unit with adults",
+    "behavioral_health": true,
+    "employment_type": "part-time",
+    "work_city": "San Mateo",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:33:04Z"
+   }
   },
   {
    "id": "find:R2662668",
@@ -224,7 +356,18 @@
    "found_at": "2026-12-16T15:30:16Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:33:11Z"
+   }
   },
   {
    "id": "find:R2662670",
@@ -237,7 +380,18 @@
    "found_at": "2026-12-16T15:30:16Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:33:16Z"
+   }
   },
   {
    "id": "find:104658612432",
@@ -250,7 +404,18 @@
    "found_at": "2026-12-16T15:30:15Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "Minimum of 1 year of experience in a level III NICU, Special Care Nursery (level II NICU) or acute care environment is preferred",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "Palo Alto",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:33:18Z"
+   }
   },
   {
    "id": "find:104645069040",
@@ -263,7 +428,18 @@
    "found_at": "2026-12-16T15:30:15Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "Experience: Minimum 2 years of previous pediatric ICU and/or cardiac experience required.",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "Palo Alto",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:33:23Z"
+   }
   },
   {
    "id": "find:104655359264",
@@ -276,7 +452,18 @@
    "found_at": "2026-12-16T15:30:13Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "1 year recent (within the last three years) experience in oncology practice, including ability to work with chemotherapeutic agents.",
+    "behavioral_health": false,
+    "employment_type": "Part-time",
+    "work_city": "Vallejo",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:33:27Z"
+   }
   },
   {
    "id": "find:104666962624",
@@ -302,7 +489,18 @@
    "found_at": "2026-12-16T15:30:13Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One year recent (within the last three years) experience as a Registered Nurse in the Emergency Department",
+    "behavioral_health": false,
+    "employment_type": "Part-time",
+    "work_city": "San Leandro",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:33:42Z"
+   }
   },
   {
    "id": "find:896698300",
@@ -45204,6 +45402,56 @@
    "license_by": null,
    "required_docs": [],
    "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-auto-providence-rn-resident-7820-srmh-multiple-specialties-feb-20-862d2769",
+   "employer": "Providence",
+   "title": "RN Resident - 7820 SRMH Multiple Specialties - Feb 2027 (Santa Rosa, CA)",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4501267447",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-auto-providence-rn-resident-7821-pv-multiple-specialties-feb-2027-7294e1b2",
+   "employer": "Providence",
+   "title": "RN Resident - 7821 PV Multiple Specialties - Feb 2027 (Petaluma, CA)",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4501268372",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
