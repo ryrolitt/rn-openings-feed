@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T18:20:10Z",
+ "generated_at": "2026-12-16T19:37:26Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -8211,29 +8211,17 @@
    }
   },
   {
-   "id": "tracked:2026-11-stanford-icu-neuro-l4-r2660958",
-   "employer": "Stanford Health Care (Palo Alto)",
-   "title": "Clinical Nurse (RN), ICU Neurosciences & Medicine (L4) - 12HR Days .90 (R2660958)",
+   "id": "find:R2660958",
+   "employer": "stanford_health",
+   "title": "Clinical Nurse (RN), ICU Neurosciences & Medicine (L4) - 12HR Days .90",
    "location": "PALO ALTO, California, United States of America",
    "url": "https://careers.stanfordhealthcare.org/us/en/job/R2660958",
-   "source": "tracked",
+   "source": "stanford_health",
    "kind": "posting",
    "found_at": "2026-11-20T15:30:24Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no close date on the posting)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
+   "tracked": false,
    "screen": {
     "new_grad_ok": false,
     "experience_years_required": 0,
