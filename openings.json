@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T07:09:40Z",
+ "generated_at": "2026-12-16T07:14:56Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -44889,7 +44889,7 @@
    "tier": null,
    "tracked": true,
    "close_at": "2026-12-20T23:59:00-08:00",
-   "close_source": "NorthBay Oracle HCM recruitingCEJobRequisitionDetails ById 6074 (erou, CX_1), description read 2026-12-15 23:12 PT: 'Applications must be submitted by 11:59pm on 12/20/2026 for consideration'",
+   "close_source": "NorthBay Oracle HCM recruitingCEJobRequisitionDetails ById 6074 (erou, CX_1), description read 2026-12-15 23:09 PT: 'Applications must be submitted by 11:59pm on 12/20/2026 for consideration'",
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
