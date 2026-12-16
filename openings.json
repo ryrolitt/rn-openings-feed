@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T16:40:31Z",
+ "generated_at": "2026-12-16T16:43:21Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -153,11 +153,11 @@
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
-    "resume with clinical rotations (facility, unit, hours)",
+    "resume",
     "certifications",
-    "unofficial transcript",
-    "letter of recommendation from faculty or preceptor",
-    "letter of interest if wanting ICU/ED/WCS"
+    "unofficial_transcript",
+    "lor_faculty_preceptor",
+    "letter_of_interest_if_specialty"
    ],
    "last_seen_live": true,
    "new_grad_window": false,
