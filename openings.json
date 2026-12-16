@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T10:21:28Z",
+ "generated_at": "2026-12-16T11:16:50Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -326,39 +326,6 @@
    }
   },
   {
-   "id": "tracked:2026-12-stanford-cn2-kidney-clinic-emeryville-r2662424",
-   "employer": "Stanford Health Care (Emeryville)",
-   "title": "Clinical Nurse II - Kidney Clinic (Emeryville), FT 8h Days (req R2662424)",
-   "location": "EMERYVILLE, California, United States of America",
-   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662424",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": "2026-12-15T15:30:23Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": null,
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
-   "screen": {
-    "new_grad_ok": true,
-    "experience_years_required": 0,
-    "experience_quote": "",
-    "behavioral_health": false,
-    "employment_type": "FT",
-    "work_city": "EMERYVILLE",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-15T15:32:35Z"
-   }
-  },
-  {
    "id": "find:R2662198",
    "employer": "stanford_health",
    "title": "Clinical Nurse (RN) - Neurosurgery (AAU L6) - 0.9 FTE, 12-HR, Night Shift",
@@ -404,6 +371,30 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-15T15:32:30Z"
+   }
+  },
+  {
+   "id": "find:R2662424",
+   "employer": "stanford_health",
+   "title": "Clinical Nurse II - Kidney Clinic (Emeryville)- FT (8 Hours) Day",
+   "location": "EMERYVILLE, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662424",
+   "source": "stanford_health",
+   "kind": "posting",
+   "found_at": "2026-12-15T15:30:23Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "FT",
+    "work_city": "EMERYVILLE",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-15T15:32:35Z"
    }
   },
   {
