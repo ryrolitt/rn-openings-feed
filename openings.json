@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T04:20:18Z",
+ "generated_at": "2026-12-17T05:20:40Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -23097,7 +23097,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-17T02:17:07Z",
+   "window_checked_at": "2026-12-17T05:17:11Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -39435,7 +39435,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-17T02:17:06Z",
+   "window_checked_at": "2026-12-17T05:17:11Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -39468,7 +39468,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-17T02:17:07Z",
+   "window_checked_at": "2026-12-17T05:17:11Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -39501,7 +39501,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-17T02:17:10Z",
+   "window_checked_at": "2026-12-17T05:17:13Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -42255,7 +42255,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-17T02:17:03Z"
+   "window_checked_at": "2026-12-17T05:17:10Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -42703,7 +42703,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-17T02:17:03Z"
+   "window_checked_at": "2026-12-17T05:17:10Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
@@ -42919,7 +42919,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-17T02:17:03Z"
+   "window_checked_at": "2026-12-17T05:17:10Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
@@ -43271,7 +43271,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-17T02:17:07Z"
+   "window_checked_at": "2026-12-17T05:17:11Z"
   },
   {
    "id": "tracked:2026-kaiser-ncal-recruiter-kaylee-everson",
@@ -44141,7 +44141,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-17T02:17:08Z"
+   "window_checked_at": "2026-12-17T05:17:12Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
@@ -44737,7 +44737,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-17T02:17:09Z"
+   "window_checked_at": "2026-12-17T05:17:12Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -44759,7 +44759,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-17T02:17:09Z"
+   "window_checked_at": "2026-12-17T05:17:12Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
@@ -45358,28 +45358,6 @@
    "title": "Clinical Nurse II, Per Diem Evenings, BHS Aspire Program (R00018166, Los Gatos)",
    "location": "",
    "url": "https://ech.wd5.myworkdayjobs.com/ech/job/Los-Gatos-CA/Clinical-Nurse-II---PD---Eves---BHS---Aspire-Program---LG_R00018166",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": null,
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-12-el-camino-bh-acute-09-eves-r00018242",
-   "employer": "El Camino Health",
-   "title": "Clinical Nurse II, 0.9 FTE Evenings, Behavioral Health Acute (R00018242, Mountain View)",
-   "location": "",
-   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/Mountain-View-CA/Clinical-Nurse-II---09---Eves---Behavioral-Health---Acute---MV_R00018242",
    "source": "tracked",
    "kind": "posting",
    "found_at": null,
