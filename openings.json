@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T12:18:53Z",
+ "generated_at": "2026-12-17T13:19:25Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -42255,7 +42255,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-17T08:17:56Z"
+   "window_checked_at": "2026-12-17T13:17:32Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
