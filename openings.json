@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T02:39:38Z",
+ "generated_at": "2026-12-17T03:19:56Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -9152,29 +9152,17 @@
    }
   },
   {
-   "id": "tracked:2026-11-stanford-cn2-urology-surgery-r2660477",
-   "employer": "Stanford Health Care (Palo Alto)",
-   "title": "Clinical Nurse II (RN) - Urology Surgery - 1.0 FTE, Days (8HRS) (R2660477)",
+   "id": "find:R2660477",
+   "employer": "stanford_health",
+   "title": "CLINICAL NURSE II (RN) - Urology Surgery - 1.0 FTE, Days (8HRS)",
    "location": "PALO ALTO, California, United States of America",
    "url": "https://careers.stanfordhealthcare.org/us/en/job/R2660477",
-   "source": "tracked",
+   "source": "stanford_health",
    "kind": "posting",
    "found_at": "2026-11-18T15:30:20Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no close date on the posting)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
+   "tracked": false,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
