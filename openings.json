@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T02:18:44Z",
+ "generated_at": "2026-12-17T02:39:38Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -1070,9 +1070,9 @@
    "bh_tag": false,
    "tier": null,
    "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
-   "date_verified_at": null,
+   "close_at": "2026-12-17T23:55:00-08:00",
+   "close_source": "Providence's Oracle posting 474860 (evac.fa.us2.oraclecloud.com recruitingCEJobRequisitionDetails), ExternalPostedEndDate 2026-12-18T07:55:00Z, read 2026-12-16 18:39 PT",
+   "date_verified_at": "2026-12-17T02:39:00Z",
    "license_by": null,
    "required_docs": [
     "cover_letter",
@@ -1106,9 +1106,9 @@
    "bh_tag": false,
    "tier": null,
    "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
-   "date_verified_at": null,
+   "close_at": "2026-12-17T23:55:00-08:00",
+   "close_source": "Providence's Oracle posting 475623 (evac.fa.us2.oraclecloud.com recruitingCEJobRequisitionDetails), ExternalPostedEndDate 2026-12-18T07:55:00Z, read 2026-12-16 18:39 PT",
+   "date_verified_at": "2026-12-17T02:39:00Z",
    "license_by": null,
    "required_docs": [
     "cover_letter",
