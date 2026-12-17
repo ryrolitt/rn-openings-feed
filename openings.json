@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T16:20:46Z",
+ "generated_at": "2026-12-17T16:40:42Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -440,6 +440,42 @@
    "tracked": false
   },
   {
+   "id": "tracked:2026-auto-ucsf-health-registered-nurse-pd-adolescent-behavioral-health-1a0aaa28",
+   "employer": "UCSF Health",
+   "title": "Registered Nurse PD - Adolescent Behavioral Health Unit (Stanyan) (San Francisco, CA)",
+   "location": "San Francisco, CA, United States",
+   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12691",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-16T15:30:52Z",
+   "bh_tag": true,
+   "tier": null,
+   "tracked": true,
+   "close_at": "2026-12-23T00:00:00-08:00",
+   "close_source": "UCSF Oracle HCM recruitingCEJobRequisitionDetails ById 12691 (and 12778), ExternalPostedEndDate 2026-12-23T08:00:00+00:00, read 2026-12-17",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Minimum of 1 year of recent inpatient hospital experience as a registered nurse",
+    "behavioral_health": true,
+    "employment_type": "per diem",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-16T15:32:17Z"
+   }
+  },
+  {
    "id": "find:12985",
    "employer": "UCSF Health",
    "title": "Registered Nurse - Acute Med/Surg (Nights)",
@@ -509,30 +545,6 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-16T15:32:12Z"
-   }
-  },
-  {
-   "id": "find:12691",
-   "employer": "UCSF Health",
-   "title": "Registered Nurse PD - Adolescent Behavioral Health Unit (Stanyan)",
-   "location": "San Francisco, CA, United States",
-   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12691",
-   "source": "ucsf_oracle",
-   "kind": "posting",
-   "found_at": "2026-12-16T15:30:52Z",
-   "bh_tag": true,
-   "tier": null,
-   "tracked": false,
-   "screen": {
-    "new_grad_ok": false,
-    "experience_years_required": 1,
-    "experience_quote": "Minimum of 1 year of recent inpatient hospital experience as a registered nurse",
-    "behavioral_health": true,
-    "employment_type": "per diem",
-    "work_city": "San Francisco",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-16T15:32:17Z"
    }
   },
   {
@@ -45898,31 +45910,6 @@
    "window_checked_at": null
   },
   {
-   "id": "tracked:2026-auto-ucsf-health-registered-nurse-pd-adolescent-behavioral-health-1a0aaa28",
-   "employer": "UCSF Health",
-   "title": "Registered Nurse PD - Adolescent Behavioral Health Unit (Stanyan) (San Francisco, CA)",
-   "location": "",
-   "url": "https://www.linkedin.com/jobs/view/4503002119",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
    "id": "tracked:2026-auto-contra-costa-county-registered-nurse-inpatient-psych-psych-e-e665e202",
    "employer": "Contra Costa County",
    "title": "Registered Nurse ( Inpatient Psych, Psych Emergency Assignments) (Martinez, CA)",
@@ -45959,8 +45946,8 @@
    "bh_tag": null,
    "tier": null,
    "tracked": true,
-   "close_at": "2026-12-20T23:59:00-08:00",
-   "close_source": "verified_from_url:2026-12-17",
+   "close_at": null,
+   "close_source": null,
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
@@ -45968,6 +45955,31 @@
     "resume"
    ],
    "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-john-muir-bhc-psych-inpatient-ft-pms-jr0018125",
+   "employer": "John Muir Health (Behavioral Health Center, Concord)",
+   "title": "RN - BHC Psychiatric Services - Inpatient - Full Time - 8 Hour - PMs - CNAB (JR0018125, posted 12/17)",
+   "location": "",
+   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Psychiatric-Services---Inpatient---Full-Time---8-Hour---PMs---CNAB_JR0018125-1",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no close date on the posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
