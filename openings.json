@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T16:40:42Z",
+ "generated_at": "2026-12-17T17:21:03Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -42690,7 +42690,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-17T13:17:32Z"
+   "window_checked_at": "2026-12-17T17:17:21Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -45979,7 +45979,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": null,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
