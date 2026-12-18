@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T16:20:51Z",
+ "generated_at": "2026-12-18T16:39:32Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -46349,6 +46349,28 @@
     "resume"
    ],
    "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-marinhealth-psych-acute-clinical-rn-ii-pt-nights-jr102573",
+   "employer": "MarinHealth Medical Center (Greenbrae)",
+   "title": "Clinical RN II, Psychiatric Acute, Part-Time, (36 Hour Shift), Nights (req 15462 - AATBD, JR102573)",
+   "location": "",
+   "url": "https://mymarinhealth.wd5.myworkdayjobs.com/MHCareers/job/Greenbrae-CA/Clinical-RN-II--Psychiatric-Acute--Part-Time---36-Hour-Shift---Nights_JR102573",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": null,
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [],
+   "last_seen_live": "2026-12-18T08:40:00-08:00",
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
