@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T06:23:36Z",
+ "generated_at": "2026-12-18T07:21:55Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -425,6 +425,56 @@
    "bh_tag": false,
    "tier": null,
    "tracked": false
+  },
+  {
+   "id": "tracked:2026-12-cchcs-san-quentin-rn-jc542845",
+   "employer": "CCHCS, San Quentin Rehabilitation Center (state corrections, Marin County)",
+   "title": "Registered Nurse, Correctional Facility, multiple Permanent Full Time (CalCareers JC-542845, position 095-213-9275-XXX)",
+   "location": "",
+   "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542845",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-17 23:21 PT",
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": "2026-12-28T00:00:00-08:00",
+   "close_source": "Verified on the employer page text: CalCareers JobPosting.aspx?JobControlId=542845, read 2026-12-17 23:21 PT: 'Final Filing Date: 12/28/2026' (time not stated; treat as start of 12/28, act by Sun 12/27). Matches the CCHCS contact letter 12/14 'Due Date: 12/28/2026'.",
+   "date_verified_at": "2026-12-17 23:21 PT",
+   "license_by": null,
+   "required_docs": [
+    "STD 678 (electronic, CalCareers)",
+    "Resume optional"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-cchcs-san-quentin-rn-infection-control-jc542841",
+   "employer": "CCHCS, San Quentin Rehabilitation Center (state corrections, Marin County)",
+   "title": "Registered Nurse, Correctional Facility (Infection Control Nurse), Permanent Full Time (CalCareers JC-542841, position 095-213-9275-XXX)",
+   "location": "",
+   "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542841",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-17 23:21 PT",
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": "2027-01-04T00:00:00-08:00",
+   "close_source": "Verified on the employer page text: CalCareers JobPosting.aspx?JobControlId=542841, read 2026-12-17 23:21 PT: 'Final Filing Date: 1/4/2027' (time not stated; treat as start of 1/4, act by Sun 1/3). Matches the CCHCS contact letter 12/17 'Due Date: 01/04/2027'.",
+   "date_verified_at": "2026-12-17 23:21 PT",
+   "license_by": null,
+   "required_docs": [
+    "STD 678 (electronic, CalCareers)",
+    "Resume optional"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
   },
   {
    "id": "find:ga:4de15379f377f64b6cdc",
@@ -43286,28 +43336,6 @@
     "resume"
    ],
    "last_seen_live": false,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-watch-cchcs-san-quentin",
-   "employer": "CCHCS San Quentin (state corrections)",
-   "title": "Registered Nurse, Correctional Facility - San Quentin (JC-529844, multiple FT permanent)",
-   "location": "",
-   "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=529844",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": "2026-10-10T23:59:00-07:00",
-   "close_source": "Verified on the employer page text: CalCareers JobPosting.aspx?JobControlId=529844, read 2026-09-28: 'Final Filing Date: 10/10/2026'; re-read 2026-10-01, 'Final Filing Date: 10/10/2026' unchanged",
-   "date_verified_at": "2026-10-01T16:40:00Z",
-   "license_by": null,
-   "required_docs": [],
-   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
