@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T18:20:19Z",
+ "generated_at": "2026-12-18T19:31:08Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -5378,42 +5378,6 @@
    }
   },
   {
-   "id": "tracked:2026-12-sutter-mission-bernal-medsurg-tele-ortho-nights-r147382",
-   "employer": "Sutter CPMC Mission Bernal (San Francisco)",
-   "title": "Staff Nurse II, Medical Surgical Telemetry Orthopedics, PT 32h Nights (R-147382)",
-   "location": "San Francisco, California, United States of America",
-   "url": "https://jobs.sutterhealth.org/us/en/job/R-147382",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": "2026-12-01T03:55:40Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no close date on the employer page)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
-   "screen": {
-    "new_grad_ok": true,
-    "experience_years_required": 0,
-    "experience_quote": "",
-    "behavioral_health": false,
-    "employment_type": "part-time",
-    "work_city": "San Francisco",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-01T03:57:19Z"
-   }
-  },
-  {
    "id": "find:R-146617",
    "employer": "sutter",
    "title": "Registered Nurse II, Dermatology",
@@ -5555,6 +5519,30 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-01T03:57:17Z"
+   }
+  },
+  {
+   "id": "find:R-147382",
+   "employer": "sutter",
+   "title": "Staff Nurse II, Medical Surgical Telemetry Orthopedics",
+   "location": "San Francisco, California, United States of America",
+   "url": "https://jobs.sutterhealth.org/us/en/job/R-147382",
+   "source": "sutter",
+   "kind": "posting",
+   "found_at": "2026-12-01T03:55:40Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-01T03:57:19Z"
    }
   },
   {
