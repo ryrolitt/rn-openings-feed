@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T15:35:21Z",
+ "generated_at": "2026-12-18T15:40:29Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -17,17 +17,40 @@
    "tracked": false
   },
   {
-   "id": "find:8238300003",
+   "id": "tracked:2026-auto-crestwood-behavioral-health-registered-nurse-rn-38300003",
    "employer": "Crestwood Behavioral Health",
-   "title": "Registered Nurse | RN",
+   "title": "Registered Nurse | RN (San Francisco, California)",
    "location": "San Francisco, California",
    "url": "https://job-boards.greenhouse.io/crestwoodcareers/jobs/8238300003",
-   "source": "crestwood",
+   "source": "tracked",
    "kind": "posting",
    "found_at": "2026-12-18T15:32:53Z",
    "bh_tag": true,
    "tier": null,
-   "tracked": false
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "Previous experience in mental health nursing preferred.",
+    "behavioral_health": true,
+    "employment_type": "",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:33:56Z"
+   }
   },
   {
    "id": "find:12685",
@@ -40,7 +63,18 @@
    "found_at": "2026-12-18T15:31:06Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One year of recent adult RN experience (within the past 5 years) in a high-acuity, high volume, inpatient, surgical Pre-Op/PACU setting.",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:34:02Z"
+   }
   },
   {
    "id": "find:13100",
@@ -53,7 +87,18 @@
    "found_at": "2026-12-18T15:31:06Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 5,
+    "experience_quote": "Five (5) or more years of recent RN fetal medicine or clinical neonatal intensive card or high -risk perinatal experience",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:34:07Z"
+   }
   },
   {
    "id": "find:5577204",
@@ -66,7 +111,18 @@
    "found_at": "2026-12-18T15:30:28Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One year of experience equivalent to the Sonoma County class of Public Health Nurse II.",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "Santa Rosa",
+    "restricted_to_internal": true,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:34:10Z"
+   }
   },
   {
    "id": "find:R-148695",
@@ -79,7 +135,18 @@
    "found_at": "2026-12-18T15:30:19Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: 2 years recent relevant experience.",
+    "behavioral_health": false,
+    "employment_type": "Full Time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:34:14Z"
+   }
   },
   {
    "id": "find:R-149054",
@@ -92,7 +159,18 @@
    "found_at": "2026-12-18T15:30:19Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Minimum one year of current experience in area of specialty Required",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "Berkeley",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:34:17Z"
+   }
   },
   {
    "id": "find:R-149095",
@@ -105,7 +183,18 @@
    "found_at": "2026-12-18T15:30:19Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Minimum one year of current experience in area of specialty Required",
+    "behavioral_health": false,
+    "employment_type": "Short Hour",
+    "work_city": "Oakland",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:34:18Z"
+   }
   },
   {
    "id": "find:R-136116",
@@ -118,7 +207,18 @@
    "found_at": "2026-12-18T15:30:19Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "2 years of recent relevant experience as an RN in ICU Setting",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:34:22Z"
+   }
   },
   {
    "id": "find:R-136138",
@@ -131,7 +231,18 @@
    "found_at": "2026-12-18T15:30:19Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "2 years of recent relevant experience as Telemetry RN in an acute care hospital.",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:34:26Z"
+   }
   },
   {
    "id": "find:R2662620",
@@ -144,7 +255,18 @@
    "found_at": "2026-12-18T15:30:18Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Full time",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:34:29Z"
+   }
   },
   {
    "id": "find:104744867024",
@@ -157,7 +279,18 @@
    "found_at": "2026-12-18T15:30:15Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One year recent (within the last 3 years) experience as a Registered Nurse (RN) in an Acute hospital setting circulating on a variety of surgical procedures in multiple specialties",
+    "behavioral_health": false,
+    "employment_type": "Part-time",
+    "work_city": "San Rafael",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:34:32Z"
+   }
   },
   {
    "id": "find:104742105680",
@@ -170,7 +303,18 @@
    "found_at": "2026-12-18T15:30:15Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One year recent (within the last 3 years) experience as a Registered Nurse (RN) in an Acute hospital setting circulating on a variety of surgical procedures in multiple specialties or completion of a KP training program.",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "Walnut Creek",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:34:36Z"
+   }
   },
   {
    "id": "find:104742053168",
@@ -183,7 +327,18 @@
    "found_at": "2026-12-18T15:30:15Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "One year recent (within the last 3 years) experience as a Registered Nurse (RN) in an Acute hospital setting circulating on a variety of surgical procedures in multiple specialties or completion of a KP training program.",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "Walnut Creek",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-18T15:34:41Z"
+   }
   },
   {
    "id": "find:897095900",
