@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T08:22:23Z",
+ "generated_at": "2026-12-18T09:22:47Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -42740,7 +42740,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-18T06:18:34Z"
+   "window_checked_at": "2026-12-18T09:18:48Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -45810,28 +45810,6 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-12-el-camino-aspire-perdiem-eves-r00018166",
-   "employer": "El Camino Health",
-   "title": "Clinical Nurse II, Per Diem Evenings, BHS Aspire Program (R00018166, Los Gatos)",
-   "location": "",
-   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/Los-Gatos-CA/Clinical-Nurse-II---PD---Eves---BHS---Aspire-Program---LG_R00018166",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": null,
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [],
    "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
