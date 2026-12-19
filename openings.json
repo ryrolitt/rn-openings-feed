@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T16:41:03Z",
+ "generated_at": "2026-12-19T16:46:26Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -1024,6 +1024,7 @@
    "license_by": null,
    "required_docs": [
     "STD 678 (electronic, CalCareers)",
+    "Professional License - Registered Nurse (the JC-529844 wizard required it)",
     "Resume optional"
    ],
    "last_seen_live": true,
