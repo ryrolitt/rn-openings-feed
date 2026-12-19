@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T16:18:52Z",
+ "generated_at": "2026-12-19T16:41:03Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -42,7 +42,7 @@
   },
   {
    "id": "tracked:2026-auto-santaclara-clinical-nurse-i-extra-help-specialty-training-pr-5581112",
-   "employer": "santaclara",
+   "employer": "County of Santa Clara (Santa Clara Valley Healthcare)",
    "title": "Clinical Nurse I - Extra Help - Specialty Training Programs (Throughout the County of Santa Clara, CA)",
    "location": "Throughout the County of Santa Clara, CA",
    "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5581112/clinical-nurse-i-extra-help-specialty-training-programs",
@@ -52,8 +52,8 @@
    "bh_tag": false,
    "tier": null,
    "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "close_at": "2027-01-04T23:59:00-08:00",
+   "close_source": "County of Santa Clara NEOGOV posting 5581112, read 2026-12-19: \"Closing Date 1/4/2027 11:59 PM Pacific\"",
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
@@ -45893,30 +45893,6 @@
    "window_checked_at": null
   },
   {
-   "id": "tracked:2026-12-seneca-empower-strtp-subacute-rn-subac002291",
-   "employer": "Seneca Family of Agencies (Empower STRTP, San Leandro)",
-   "title": "Sub-Acute Nurse, Empower STRTP youth residential (UKG SUBAC002291)",
-   "location": "",
-   "url": "https://recruiting2.ultipro.com/SEN1004SFOA/JobBoard/e85807a6-557f-4b7f-b252-ea8bae0291e9/OpportunityDetail?opportunityId=97cbe017-1b36-4368-a580-e8e06a95edda",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no close date on the employer page)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
    "id": "tracked:2026-auto-seneca-family-of-agencies-sub-acute-nurse-8173dfae",
    "employer": "Seneca Family of Agencies",
    "title": "Sub-Acute Nurse (San Leandro, CA)",
@@ -46060,31 +46036,6 @@
    "required_docs": [
     "cover_letter",
     "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-12-seneca-welcoming-center-crisis-nurse-crisi002300",
-   "employer": "Seneca Family of Agencies (Welcoming Center, San Jose)",
-   "title": "Crisis Nurse - Per Diem, Welcoming Center youth receiving center (UKG CRISI002300)",
-   "location": "",
-   "url": "https://recruiting2.ultipro.com/SEN1004SFOA/JobBoard/e85807a6-557f-4b7f-b252-ea8bae0291e9/OpportunityDetail?opportunityId=e05dc59d-848e-4e0f-a96f-7f8d116bf487",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no close date on the employer page)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "resume",
-    "cover_letter"
    ],
    "last_seen_live": true,
    "new_grad_window": false,
