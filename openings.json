@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T15:33:13Z",
+ "generated_at": "2026-12-19T15:38:26Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -27,20 +27,54 @@
    "found_at": "2026-12-19T15:30:36Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 1,
+    "experience_quote": "Minimum Experience: One year of directly related experience. New graduates will be considered.",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "Alameda",
+    "restricted_to_internal": true,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-19T15:33:14Z"
+   }
   },
   {
-   "id": "find:5581112",
+   "id": "tracked:2026-auto-santaclara-clinical-nurse-i-extra-help-specialty-training-pr-5581112",
    "employer": "santaclara",
-   "title": "Clinical Nurse I - Extra Help - Specialty Training Programs",
+   "title": "Clinical Nurse I - Extra Help - Specialty Training Programs (Throughout the County of Santa Clara, CA)",
    "location": "Throughout the County of Santa Clara, CA",
    "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5581112/clinical-nurse-i-extra-help-specialty-training-programs",
-   "source": "neogov_bay_area",
+   "source": "tracked",
    "kind": "posting",
    "found_at": "2026-12-19T15:30:23Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Extra Help (temporary)",
+    "work_city": "Throughout the County of Santa Clara",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-19T15:33:18Z"
+   }
   },
   {
    "id": "find:R-149453",
@@ -53,7 +87,18 @@
    "found_at": "2026-12-19T15:30:15Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "EXPERIENCE TYPICALLY REQUIRED Must have Two years of Perioperative / Pre admission Testing RN experience",
+    "behavioral_health": false,
+    "employment_type": "Full Time",
+    "work_city": "Castro Valley",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-19T15:33:22Z"
+   }
   },
   {
    "id": "find:R-146930",
@@ -66,7 +111,18 @@
    "found_at": "2026-12-19T15:30:15Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "Minimum two years of inpatient acute care experience Required",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "Berkeley",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-19T15:33:26Z"
+   }
   },
   {
    "id": "find:R-149043",
@@ -79,7 +135,18 @@
    "found_at": "2026-12-19T15:30:15Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "Minimum two year current experience in area of specialty Required",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "Castro Valley",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-19T15:33:29Z"
+   }
   },
   {
    "id": "find:R2659316",
@@ -92,7 +159,18 @@
    "found_at": "2026-12-19T15:30:14Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "1 year of RN experience required.",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "Palo Alto",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-19T15:33:33Z"
+   }
   },
   {
    "id": "find:104780978144",
@@ -105,7 +183,18 @@
    "found_at": "2026-12-19T15:30:10Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "1 year recent experience (within the last 3 years) in a cardiac cath lab",
+    "behavioral_health": false,
+    "employment_type": "Regular",
+    "work_city": "San Francisco",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-19T15:33:43Z"
+   }
   },
   {
    "id": "find:478060",
@@ -118,7 +207,18 @@
    "found_at": "2026-12-19T15:30:06Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "1 year of Nursing experience.",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "Santa Rosa",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-19T15:33:47Z"
+   }
   },
   {
    "id": "find:ga:7afd185fcecfd5a9583e",
@@ -46476,6 +46576,56 @@
    "license_by": null,
    "required_docs": [],
    "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-auto-crestwood-behavioral-health-inc-registered-nurse-rn-2df3aa0e",
+   "employer": "Crestwood Behavioral Health, Inc.",
+   "title": "Registered Nurse | RN (San Francisco, CA)",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4503796357",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-auto-john-muir-health-rn-bhc-psychiatric-services-inpatient-full-e2301910",
+   "employer": "John Muir Health",
+   "title": "RN - BHC Psychiatric Services - Inpatient - Full Time - 8 Hour - PMs - CNAB (Concord, CA)",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4502014812",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
