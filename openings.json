@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T00:20:18Z",
+ "generated_at": "2026-12-20T01:20:41Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -40522,7 +40522,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-19T21:19:21Z",
+   "window_checked_at": "2026-12-20T01:18:22Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -45173,7 +45173,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-19T21:19:21Z"
+   "window_checked_at": "2026-12-20T01:18:22Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
