@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T01:20:41Z",
+ "generated_at": "2026-12-20T02:21:06Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -45668,7 +45668,7 @@
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
