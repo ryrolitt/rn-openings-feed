@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T06:22:34Z",
+ "generated_at": "2026-12-20T07:22:56Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -40522,7 +40522,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-20T04:18:38Z",
+   "window_checked_at": "2026-12-20T07:19:13Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -40555,7 +40555,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-20T04:18:40Z",
+   "window_checked_at": "2026-12-20T07:19:17Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -45173,7 +45173,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-20T04:18:39Z"
+   "window_checked_at": "2026-12-20T07:19:14Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
@@ -45769,7 +45769,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-20T04:18:40Z"
+   "window_checked_at": "2026-12-20T07:19:15Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -45791,7 +45791,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-20T04:18:40Z"
+   "window_checked_at": "2026-12-20T07:19:16Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
