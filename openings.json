@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T23:19:50Z",
+ "generated_at": "2026-12-20T00:20:18Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -40555,7 +40555,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-19T20:19:39Z",
+   "window_checked_at": "2026-12-20T00:18:38Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -45769,7 +45769,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-19T20:19:39Z"
+   "window_checked_at": "2026-12-20T00:18:38Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -45791,7 +45791,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-19T20:19:39Z"
+   "window_checked_at": "2026-12-20T00:18:38Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
