@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T19:21:47Z",
+ "generated_at": "2026-12-20T19:29:19Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -39,8 +39,8 @@
    "bh_tag": true,
    "tier": null,
    "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no close date on the posting)",
+   "close_at": "2026-12-23T00:00:00-08:00",
+   "close_source": "John Muir Health Workday CXS job detail for JR0018125, field jobPostingEndDateAsText 'End Date: December 23, 2026', read 2026-12-20 08:48 PT",
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
@@ -44126,33 +44126,6 @@
    "window_checked_at": null
   },
   {
-   "id": "tracked:2026-09-ucla-health-nurse-residency",
-   "employer": "UCLA Health (Los Angeles — OUTSIDE 90-min radius)",
-   "title": "Nurse Residency Program, Spring 2027 cohort",
-   "location": "",
-   "url": "https://uclahealth.avature.net/careers/JobDetail/Nurse-Residency-Program/32875",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": "2026-09-11T17:00:00-07:00",
-   "close_source": "VERIFIED 2026-08-06 verbatim on uclahealthcareers.org: 'window ... will open September 4, 2026 and will close on September 11, 2026 at 5pm (Pacific)'",
-   "date_verified_at": "2026-09-04",
-   "license_by": null,
-   "required_docs": [
-    "resume",
-    "cover_letter",
-    "two_letters_of_recommendation",
-    "post_submit_talent_plus_questionnaire"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
    "id": "tracked:2026-gig-getlabs-mobile-phlebotomist",
    "employer": "Getlabs (mobile at-home diagnostics)",
    "title": "Mobile Phlebotomist — PRN / part-time, Oakland",
@@ -46687,6 +46660,50 @@
     "resume"
    ],
    "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-dsh-napa-ect-rn-safety-jc543485",
+   "employer": "California Department of State Hospitals - Napa",
+   "title": "Registered Nurse (Safety) - ECT, Medical Ancillary Services (JC-543485)",
+   "location": "",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543485",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": "2027-01-08T00:00:00-08:00",
+   "close_source": "CalCareers JobPosting.aspx?JobControlId=543485, 'Final Filing Date: 1/8/2027', read 2026-12-20 08:50 PT (time not stated; treated as start of 1/8)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": null,
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-cchcs-solano-rn-jc543551",
+   "employer": "CCHCS, California State Prison Solano (Vacaville)",
+   "title": "Registered Nurse, Correctional Facility (JC-543551)",
+   "location": "",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543551",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": "2027-01-03T00:00:00-08:00",
+   "close_source": "CalCareers JobPosting.aspx?JobControlId=543551, 'Final Filing Date: 1/3/2027', read 2026-12-20 11:28 PT (time not stated; treated as start of 1/3)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": null,
+   "last_seen_live": null,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
