@@ -1,8 +1,92 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T15:21:00Z",
+ "generated_at": "2026-12-20T15:36:13Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:R2662415",
+   "employer": "stanford_health",
+   "title": "Clinical Nurse (RN) - Life Flight - 0.90 FTE, 12-HR, Rotating Shift",
+   "location": "PALO ALTO, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662415",
+   "source": "stanford_health",
+   "kind": "posting",
+   "found_at": "2026-12-20T15:30:14Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 5,
+    "experience_quote": "5 years of Intensive Care and/or Emergency Department experience required",
+    "behavioral_health": false,
+    "employment_type": "0.9 FTE Part time Rotating - 12 Hour",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-20T15:33:26Z"
+   }
+  },
+  {
+   "id": "tracked:2026-12-john-muir-bhc-psych-inpatient-ft-pms-jr0018125",
+   "employer": "John Muir Health (Behavioral Health Center, Concord)",
+   "title": "RN - BHC Psychiatric Services - Inpatient - Full Time - 8 Hour - PMs - CNAB (JR0018125, posted 12/17)",
+   "location": "Concord",
+   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Psychiatric-Services---Inpatient---Full-Time---8-Hour---PMs---CNAB_JR0018125-1",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-20T15:30:13Z",
+   "bh_tag": true,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no close date on the posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": true,
+    "employment_type": "Full Time",
+    "work_city": "Concord",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-20T15:33:31Z"
+   }
+  },
+  {
+   "id": "find:JR0018148",
+   "employer": "john_muir",
+   "title": "RN - WCMC Neuro/Trauma ICU - Full Time - 12 Hour - Nights",
+   "location": "Walnut Creek",
+   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Walnut-Creek/RN---WCMC-Neuro-Trauma-ICU---Full-Time---12-Hour---Nights_JR0018148",
+   "source": "john_muir",
+   "kind": "posting",
+   "found_at": "2026-12-20T15:30:13Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0.5,
+    "experience_quote": "6 Months Nursing - Medical Acute Care - Required",
+    "behavioral_health": false,
+    "employment_type": "full-time",
+    "work_city": "Walnut Creek",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-20T15:33:31Z"
+   }
+  },
   {
    "id": "find:ga:bdff1b79ed098c334d44",
    "employer": "(see employer page)",
@@ -46486,31 +46570,6 @@
    "window_checked_at": null
   },
   {
-   "id": "tracked:2026-12-john-muir-bhc-psych-inpatient-ft-pms-jr0018125",
-   "employer": "John Muir Health (Behavioral Health Center, Concord)",
-   "title": "RN - BHC Psychiatric Services - Inpatient - Full Time - 8 Hour - PMs - CNAB (JR0018125, posted 12/17)",
-   "location": "",
-   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Psychiatric-Services---Inpatient---Full-Time---8-Hour---PMs---CNAB_JR0018125-1",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no close date on the posting)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
    "id": "tracked:2026-12-marinhealth-psych-acute-clinical-rn-ii-pt-nights-jr102573",
    "employer": "MarinHealth Medical Center (Greenbrae)",
    "title": "Clinical RN II, Psychiatric Acute, Part-Time, (36 Hour Shift), Nights (req 15462 - AATBD, JR102573)",
@@ -46578,6 +46637,56 @@
     "resume"
    ],
    "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-auto-black-women-s-mental-health-institute-registered-nurse-er-96306d33",
+   "employer": "Black Women's Mental Health Institute",
+   "title": "Registered Nurse (ER) (San Francisco, CA)",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4502987126",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-auto-ucsf-health-registered-nurse-adolescent-behavioral-health-un-0760916b",
+   "employer": "UCSF Health",
+   "title": "Registered Nurse - Adolescent Behavioral Health Unit (Stanyan) (San Francisco, CA)",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4502782684",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
