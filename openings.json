@@ -1,8 +1,45 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T15:21:06Z",
+ "generated_at": "2026-12-21T15:36:23Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:ga:d1f6059ce03c4474db6d",
+   "employer": "Santa Clara Valley Medical Center Rn Residency",
+   "title": "OPEN NOW: New grad RN residency window, Santa Clara Valley Medical Center Rn Residency: accepting applications [pointer: verify on the hospital's page]",
+   "location": "Bay Area, CA",
+   "url": "https://nursegradalert.com/programs/santa-clara-valley-medical-center-rn-residency#opened-20261220",
+   "source": "gmail_alerts",
+   "kind": "announcement",
+   "found_at": "2026-12-21T15:33:02Z",
+   "bh_tag": false,
+   "tier": "A",
+   "tracked": false
+  },
+  {
+   "id": "find:R-148318",
+   "employer": "sutter",
+   "title": "Staff Nurse II, Medical-Surgical Oncology",
+   "location": "Burlingame, California, United States of America",
+   "url": "https://jobs.sutterhealth.org/us/en/job/R-148318",
+   "source": "sutter",
+   "kind": "posting",
+   "found_at": "2026-12-21T15:30:18Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "2 years of acute inpatient medical-surgical oncology experience.",
+    "behavioral_health": false,
+    "employment_type": "Per Diem",
+    "work_city": "Burlingame",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-21T15:33:21Z"
+   }
+  },
   {
    "id": "find:R2662415",
    "employer": "stanford_health",
