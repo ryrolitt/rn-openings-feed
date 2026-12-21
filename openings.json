@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T20:11:20Z",
+ "generated_at": "2026-12-21T20:20:18Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -24272,7 +24272,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-21T17:16:44Z",
+   "window_checked_at": "2026-12-21T20:16:51Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -40610,7 +40610,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-21T17:16:44Z",
+   "window_checked_at": "2026-12-21T20:16:51Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43430,7 +43430,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-21T17:16:43Z"
+   "window_checked_at": "2026-12-21T20:16:49Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -43878,7 +43878,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-21T17:16:43Z"
+   "window_checked_at": "2026-12-21T20:16:50Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
@@ -44072,7 +44072,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-21T17:16:43Z"
+   "window_checked_at": "2026-12-21T20:16:50Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
@@ -44397,7 +44397,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-21T17:16:44Z"
+   "window_checked_at": "2026-12-21T20:16:51Z"
   },
   {
    "id": "tracked:2026-kaiser-ncal-recruiter-kaylee-everson",
@@ -45762,7 +45762,7 @@
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
