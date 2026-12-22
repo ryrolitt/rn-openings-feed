@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T04:03:37Z",
+ "generated_at": "2026-12-22T04:09:01Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -178,8 +178,10 @@
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
+    "resume",
     "cover_letter",
-    "resume"
+    "cpr_certificate",
+    "license"
    ],
    "last_seen_live": true,
    "new_grad_window": false,
