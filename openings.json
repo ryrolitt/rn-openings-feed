@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T03:19:17Z",
+ "generated_at": "2026-12-22T04:03:37Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -24357,30 +24357,6 @@
    "window_checked_at": null
   },
   {
-   "id": "tracked:2026-progress-foundation-dore-ucc-perdiem-rn-591925",
-   "employer": "Progress Foundation - Dore Urgent Care Center (SF psychiatric urgent care, 52 Dore St)",
-   "title": "Per Diem Registered Nurse, Dore Urgent Care Center (Paycom job 591925)",
-   "location": "",
-   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/444966445FC6C91E34A7CFCF53779924/jobs/591925",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": "2026-10-17T18:52:42.237778+00:00",
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "no close date on the employer's Paycom posting (rolling)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
    "id": "tracked:2026-baywell-oakland-rn-li4478119099",
    "employer": "Baywell Health Community (Oakland, outpatient)",
    "title": "Registered Nurse (outpatient, two clinic sites)",
@@ -44718,28 +44694,6 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-generations-bayberry-concord-bh-rn-perdiem",
-   "employer": "Generations Healthcare - Bayberry Skilled Nursing and Healthcare Center (Concord)",
-   "title": "Registered Nurse (RN), Behavioral Health Unit (STP), Per Diem AM/PM/NOC (Jobvite oPc0Afwl)",
-   "location": "",
-   "url": "https://jobs.jobvite.com/lifegen/job/oPc0Afwl",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling; no close date on the Jobvite posting (read 2026-10-25)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [],
    "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
