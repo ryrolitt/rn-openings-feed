@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T17:34:29Z",
+ "generated_at": "2026-12-23T17:35:51Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -97,6 +97,78 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-23T15:33:38Z"
+   }
+  },
+  {
+   "id": "tracked:2026-12-el-camino-bh-acute-per-diem-days-r00018344",
+   "employer": "El Camino Health",
+   "title": "Clinical Nurse II, Per Diem Days, Behavioral Health Acute (R00018344, Mountain View)",
+   "location": "Mountain View, CA",
+   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/Mountain-View-CA/Clinical-Nurse-II---Per-Diem---Days---Behavioral-Health---Acute---MV_R00018344",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-23T15:30:43Z",
+   "bh_tag": true,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no end date on the Workday posting, CXS read 2026-12-23 08:49 PT)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume",
+    "cover_letter"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "Must have recent one (1) year clinical nursing experience in area of specialty preferred.",
+    "behavioral_health": true,
+    "employment_type": "Per diem",
+    "work_city": "Mountain View",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-23T15:33:59Z"
+   }
+  },
+  {
+   "id": "tracked:2026-12-el-camino-bh-partial-stay-07-days-r00018289",
+   "employer": "El Camino Health",
+   "title": "Clinical Nurse II, 0.7 FTE Days, Behavioral Health Partial Stay (R00018289, Mountain View)",
+   "location": "Mountain View, CA",
+   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/Mountain-View-CA/Clinical-Nurse-II---07---Days---Behavioral-Health-Partial-Stay---MV_R00018289",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-23T15:30:43Z",
+   "bh_tag": true,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no end date on the Workday posting, CXS read 2026-12-23 08:49 PT)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume",
+    "cover_letter"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "Must have recent one (1) year clinical nursing experience in area of specialty preferred.",
+    "behavioral_health": true,
+    "employment_type": "part-time",
+    "work_city": "Mountain View",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-23T15:34:02Z"
    }
   },
   {
@@ -217,54 +289,6 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-23T15:33:55Z"
-   }
-  },
-  {
-   "id": "find:R00018344",
-   "employer": "el_camino",
-   "title": "Clinical Nurse II - Per Diem - Days - Behavioral Health - Acute @ MV",
-   "location": "Mountain View, CA",
-   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/Mountain-View-CA/Clinical-Nurse-II---Per-Diem---Days---Behavioral-Health---Acute---MV_R00018344",
-   "source": "el_camino",
-   "kind": "posting",
-   "found_at": "2026-12-23T15:30:43Z",
-   "bh_tag": true,
-   "tier": null,
-   "tracked": false,
-   "screen": {
-    "new_grad_ok": false,
-    "experience_years_required": 0,
-    "experience_quote": "Must have recent one (1) year clinical nursing experience in area of specialty preferred.",
-    "behavioral_health": true,
-    "employment_type": "Per diem",
-    "work_city": "Mountain View",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-23T15:33:59Z"
-   }
-  },
-  {
-   "id": "find:R00018289",
-   "employer": "el_camino",
-   "title": "Clinical Nurse II - 0.7 - Days - Behavioral Health-Partial Stay @ MV",
-   "location": "Mountain View, CA",
-   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/Mountain-View-CA/Clinical-Nurse-II---07---Days---Behavioral-Health-Partial-Stay---MV_R00018289",
-   "source": "el_camino",
-   "kind": "posting",
-   "found_at": "2026-12-23T15:30:43Z",
-   "bh_tag": true,
-   "tier": null,
-   "tracked": false,
-   "screen": {
-    "new_grad_ok": false,
-    "experience_years_required": 0,
-    "experience_quote": "Must have recent one (1) year clinical nursing experience in area of specialty preferred.",
-    "behavioral_health": true,
-    "employment_type": "part-time",
-    "work_city": "Mountain View",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-23T15:34:02Z"
    }
   },
   {
@@ -1066,17 +1090,29 @@
    }
   },
   {
-   "id": "find:77148",
-   "employer": "Adventist Health",
-   "title": "RN, House Supervisor, Night Shift, Per Diem",
+   "id": "tracked:2026-12-adventist-vallejo-house-supervisor-per-diem-nights-77148",
+   "employer": "Adventist Health Vallejo (freestanding psychiatric hospital)",
+   "title": "RN, House Supervisor, Night Shift, Per Diem (Vallejo, Oracle 77148)",
    "location": "Vallejo, CA, United States",
    "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77148",
-   "source": "adventist",
+   "source": "tracked",
    "kind": "posting",
    "found_at": "2026-12-22T15:30:33Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling (Oracle ExternalPostedEndDate null, read 2026-12-23 08:50 PT)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume",
+    "cover_letter"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
    "screen": {
     "new_grad_ok": false,
     "experience_years_required": 0,
@@ -48387,6 +48423,31 @@
     "cover_letter"
    ],
    "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-john-muir-bhc-psych-perdiem-jr0018155",
+   "employer": "John Muir Health (Behavioral Health Center, Concord)",
+   "title": "RN - BHC Psychiatric Services - Inpatient - Per Diem - 8 Hour - Variable Shift (JR0018155, posted 12/22)",
+   "location": "",
+   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Psychiatric-Services---Inpatient---Per-Diem---8-Hour---Variable-Shift_JR0018155",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (no end date on the Workday posting, CXS read 2026-12-23 08:49 PT)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume",
+    "cover_letter"
+   ],
+   "last_seen_live": null,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
