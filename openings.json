@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T22:30:52Z",
+ "generated_at": "2026-12-23T23:17:04Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -2029,29 +2029,17 @@
    "tracked": false
   },
   {
-   "id": "tracked:2026-auto-crestwood-behavioral-health-registered-nurse-rn-38300003",
+   "id": "find:8238300003",
    "employer": "Crestwood Behavioral Health",
-   "title": "Registered Nurse | RN (San Francisco, California)",
+   "title": "Registered Nurse | RN",
    "location": "San Francisco, California",
    "url": "https://job-boards.greenhouse.io/crestwoodcareers/jobs/8238300003",
-   "source": "tracked",
+   "source": "crestwood",
    "kind": "posting",
    "found_at": "2026-12-18T15:32:53Z",
    "bh_tag": true,
    "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "resume",
-    "cover_letter"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
+   "tracked": false,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
