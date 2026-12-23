@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T22:18:56Z",
+ "generated_at": "2026-12-23T00:09:02Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -2720,29 +2720,17 @@
    }
   },
   {
-   "id": "tracked:2026-auto-adventist-health-rn-part-time-night-shift-76929",
+   "id": "find:76929",
    "employer": "Adventist Health",
-   "title": "RN, Part Time, Night Shift (Vallejo, CA, United States)",
+   "title": "RN, Part Time, Night Shift",
    "location": "Vallejo, CA, United States",
    "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76929",
-   "source": "tracked",
+   "source": "adventist",
    "kind": "posting",
    "found_at": "2026-12-15T15:30:37Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": true,
-   "close_at": "2026-12-19T07:02:00-08:00",
-   "close_source": "Adventist Oracle HCM recruitingCEJobRequisitionDetails ById 76929 (CX_1), field ExternalPostedEndDate '2026-12-19T15:02:00+00:00', read 2026-12-15 08:37 PT",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
+   "tracked": false,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -3660,29 +3648,17 @@
    }
   },
   {
-   "id": "tracked:2026-auto-adventist-health-rn-care-manager-day-shift-full-time-77164",
+   "id": "find:77164",
    "employer": "Adventist Health",
-   "title": "RN, Care Manager, Day Shift, Full-time (Vallejo, CA, United States)",
+   "title": "RN, Care Manager, Day Shift, Full-time",
    "location": "Vallejo, CA, United States",
    "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77164",
-   "source": "tracked",
+   "source": "adventist",
    "kind": "posting",
    "found_at": "2026-12-12T15:30:26Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": true,
-   "close_at": "2026-12-16T09:17:00-08:00",
-   "close_source": "Oracle HCM posting record for req 77164 on the employer's own board (CX_1, recruitingCEJobRequisitionDetails), ExternalPostedEndDate 2026-12-16T17:17:00+00:00, read 2026-12-12",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
+   "tracked": false,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
