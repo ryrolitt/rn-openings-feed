@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T16:21:11Z",
+ "generated_at": "2026-12-24T16:41:51Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -25,6 +25,42 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-24T15:33:29Z"
+   }
+  },
+  {
+   "id": "tracked:2026-12-northbay-queen-of-the-valley-acute-rn-reqs",
+   "employer": "NorthBay Health, Queen of the Valley (Napa)",
+   "title": "Acute Care RN, QVTR staff reqs (Oracle erou CX_1: 6142/6141 Med Surg ICU FT nights, 6146/6148 Med Surg ICU PT nights, 6149 Med Surg 2S PT nights, 6150 Progressive Care PT days, 6144 ER FT nights, 6138/6139 Float FT nights)",
+   "location": "Napa, CA, United States",
+   "url": "https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6150",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-24T15:30:46Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling (Oracle ExternalPostedEndDate null on all nine, 2026-12-24)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume",
+    "cover_letter"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-24T15:33:55Z"
    }
   },
   {
@@ -268,30 +304,6 @@
    }
   },
   {
-   "id": "find:6150",
-   "employer": "NorthBay Health",
-   "title": "Acute Care RN - QVTR Progressive Care (Part Time, Day)",
-   "location": "Napa, CA, United States",
-   "url": "https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6150",
-   "source": "northbay",
-   "kind": "posting",
-   "found_at": "2026-12-24T15:30:46Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false,
-   "screen": {
-    "new_grad_ok": false,
-    "experience_years_required": 0,
-    "experience_quote": "",
-    "behavioral_health": false,
-    "employment_type": "",
-    "work_city": "",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-24T15:33:55Z"
-   }
-  },
-  {
    "id": "find:6151",
    "employer": "NorthBay Health",
    "title": "RN First Assistant - QVTR (Per Diem, Day)",
@@ -341,7 +353,7 @@
   },
   {
    "id": "tracked:2026-auto-santaclara-clinical-nurse-i-unclassified-specialty-training-5581811",
-   "employer": "santaclara",
+   "employer": "County of Santa Clara (Santa Clara Valley Medical Center)",
    "title": "Clinical Nurse I - Unclassified - Specialty Training Programs (Throughout the County of Santa Clara, CA)",
    "location": "Throughout the County of Santa Clara, CA",
    "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5581811/clinical-nurse-i-unclassified-specialty-training-programs",
@@ -351,8 +363,8 @@
    "bh_tag": false,
    "tier": null,
    "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "close_at": "2027-01-11T23:59:00-08:00",
+   "close_source": "County of Santa Clara NEOGOV posting 5581811, read 2026-12-24 08:38 PT: \"Closing Date 1/11/2027 11:59 PM Pacific\"",
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
@@ -48904,6 +48916,30 @@
     "cover_letter"
    ],
    "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-cchcs-san-quentin-pip-psych-rn-jc543713",
+   "employer": "CCHCS, San Quentin Rehabilitation Center (Marin County)",
+   "title": "Registered Nurse, Correctional Facility (Psychiatric In Patient-PIP), Permanent Full Time (CalCareers JC-543713, position 095-213-9275-XXX)",
+   "location": "",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543713",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": "2027-01-06T23:59:00-08:00",
+   "close_source": "CalCareers JC-543713, read 2026-12-24 08:40 PT: \"Final Filing Date: 1/6/2027\" (end of day assumed; act by Tue 1/5)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "std678"
+   ],
+   "last_seen_live": null,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
