@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T03:19:29Z",
+ "generated_at": "2026-12-25T05:49:55Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -26390,7 +26390,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-25T02:16:45Z",
+   "window_checked_at": "2026-12-25T05:29:12Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -26468,31 +26468,6 @@
    "required_docs": [
     "resume",
     "cover_letter_optional"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-baywell-oakland-rn-li4478119099",
-   "employer": "Baywell Health Community (Oakland, outpatient)",
-   "title": "Registered Nurse (outpatient, two clinic sites)",
-   "location": "",
-   "url": "https://apply.appone.com/job/6acf98c14b2555046577f7a6",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": "2026-10-17T18:52:42.237778+00:00",
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling; employer ATS (Paychex AppOne) apply.appone.com/job/6acf98c14b2555046577f7a6, no close date shown, read 2026-10-18",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "resume",
-    "cover_letter (if the form offers an upload)"
    ],
    "last_seen_live": true,
    "new_grad_window": false,
@@ -42682,7 +42657,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-25T02:16:44Z",
+   "window_checked_at": "2026-12-25T05:29:11Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -42715,7 +42690,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-25T02:16:46Z",
+   "window_checked_at": "2026-12-25T05:29:12Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -42748,7 +42723,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-25T02:16:47Z",
+   "window_checked_at": "2026-12-25T05:29:14Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -45502,7 +45477,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-25T02:16:44Z"
+   "window_checked_at": "2026-12-25T05:29:10Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -45950,7 +45925,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-25T02:16:44Z"
+   "window_checked_at": "2026-12-25T05:29:11Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
@@ -46144,7 +46119,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-25T02:16:44Z"
+   "window_checked_at": "2026-12-25T05:29:11Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
@@ -46469,29 +46444,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-25T02:16:45Z"
-  },
-  {
-   "id": "tracked:2026-kaiser-ncal-recruiter-kaylee-everson",
-   "employer": "Kaiser Permanente NCAL RN Residency",
-   "title": "WARM CONTACT: Kaylee Everson, Recruiter, National Nurse Residency Program",
-   "location": "",
-   "url": "https://app.joinhandshake.com/inbox",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": null,
-   "date_verified_at": "2026-09-05",
-   "license_by": null,
-   "required_docs": [],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
+   "window_checked_at": "2026-12-25T05:29:11Z"
   },
   {
    "id": "tracked:2026-sf-dph-phn-2830",
@@ -46876,7 +46829,7 @@
    "employer": "Palo Alto Mind Body (Palo Alto; ketamine and interventional psychiatry clinic)",
    "title": "Part-Time Experienced Infusion Nurse - RN or exceptional LVN (LinkedIn 4481521186)",
    "location": "",
-   "url": "https://www.linkedin.com/jobs/view/4481521186",
+   "url": "https://apply.workable.com/pamb/j/2A5BD66A40",
    "source": "tracked",
    "kind": "posting",
    "found_at": null,
@@ -46909,30 +46862,6 @@
    "tracked": true,
    "close_at": null,
    "close_source": "rolling (LinkedIn listing; posting says deadline is contingent upon applicant volume)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-san-jose-behavioral-health-rn-indeed-fc8d1d8f",
-   "employer": "San Jose Behavioral Health (San Jose, psychiatric hospital)",
-   "title": "Registered Nurse (Indeed jk=fc8d1d8f98557075)",
-   "location": "",
-   "url": "https://www.indeed.com/viewjob?jk=fc8d1d8f98557075",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling (Indeed alert 10/30 only; Indeed page is behind Cloudflare and sanjosebehavioralhealth.com shows no careers link, 2026-10-30)",
    "date_verified_at": null,
    "license_by": null,
    "required_docs": [
@@ -47317,7 +47246,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-25T02:16:46Z"
+   "window_checked_at": "2026-12-25T05:29:12Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
@@ -47796,28 +47725,6 @@
    "window_checked_at": null
   },
   {
-   "id": "tracked:2026-sjbh-outpatient-rn-li4492177346",
-   "employer": "San Jose Behavioral Health Hospital (San Jose, outpatient program)",
-   "title": "Outpatient Registered Nurse (LinkedIn 4492177346)",
-   "location": "",
-   "url": "https://www.linkedin.com/jobs/view/4492177346/",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": null,
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [],
-   "last_seen_live": false,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
    "id": "tracked:2026-auto-john-muir-health-rn-bhc-psychiatric-services-inpatient-per-d-1cb05259",
    "employer": "John Muir Health",
    "title": "RN - BHC Psychiatric Services - Inpatient - Per Diem - 8 Hour - Variable Shifts (JR0018055, Concord)",
@@ -47913,7 +47820,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-25T02:16:46Z"
+   "window_checked_at": "2026-12-25T05:29:13Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -47935,7 +47842,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-25T02:16:46Z"
+   "window_checked_at": "2026-12-25T05:29:13Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
@@ -48892,30 +48799,6 @@
    "required_docs": [
     "resume",
     "cover_letter"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-12-cchcs-san-quentin-pip-psych-rn-jc543713",
-   "employer": "CCHCS, San Quentin Rehabilitation Center (Marin County)",
-   "title": "Registered Nurse, Correctional Facility (Psychiatric In Patient-PIP), Permanent Full Time (CalCareers JC-543713, position 095-213-9275-XXX)",
-   "location": "",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543713",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": "2027-01-06T23:59:00-08:00",
-   "close_source": "CalCareers JC-543713, read 2026-12-24 08:40 PT: \"Final Filing Date: 1/6/2027\" (end of day assumed; act by Tue 1/5)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "std678"
    ],
    "last_seen_live": true,
    "new_grad_window": false,
