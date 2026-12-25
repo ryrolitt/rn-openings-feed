@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T16:18:54Z",
+ "generated_at": "2026-12-25T16:42:13Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -15,6 +15,39 @@
    "bh_tag": false,
    "tier": "A",
    "tracked": false
+  },
+  {
+   "id": "tracked:2026-12-adventist-st-helena-cath-lab-rn-pt-days-77673-77676",
+   "employer": "Adventist Health St. Helena",
+   "title": "RN, Cath Lab, Part-time, Day Shift (Oracle 77673 and 77676, two postings)",
+   "location": "Saint Helena, CA, United States",
+   "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77673",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": "2026-12-25T15:30:27Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": null,
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Part-time",
+    "work_city": "Saint Helena",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-25T15:33:23Z"
+   }
   },
   {
    "id": "find:77676",
@@ -38,30 +71,6 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-25T15:33:20Z"
-   }
-  },
-  {
-   "id": "find:77673",
-   "employer": "Adventist Health",
-   "title": "RN, Cath Lab, Part-time, Day Shift",
-   "location": "Saint Helena, CA, United States",
-   "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/77673",
-   "source": "adventist",
-   "kind": "posting",
-   "found_at": "2026-12-25T15:30:27Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false,
-   "screen": {
-    "new_grad_ok": true,
-    "experience_years_required": 0,
-    "experience_quote": "",
-    "behavioral_health": false,
-    "employment_type": "Part-time",
-    "work_city": "Saint Helena",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-25T15:33:23Z"
    }
   },
   {
