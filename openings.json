@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T05:49:55Z",
+ "generated_at": "2026-12-25T07:20:17Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -42650,9 +42650,12 @@
    "license_by": null,
    "required_docs": [
     "resume",
-    "cover_letter",
-    "transcript",
-    "bls"
+    "recommendation_letters (1 to 3)",
+    "rn_license",
+    "bls",
+    "acls",
+    "ecg_certificate",
+    "cover_letter (optional)"
    ],
    "last_seen_live": true,
    "new_grad_window": true,
@@ -48799,6 +48802,30 @@
    "required_docs": [
     "resume",
     "cover_letter"
+   ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-cchcs-san-quentin-pip-psych-rn-jc543713",
+   "employer": "CCHCS, San Quentin Rehabilitation Center (Marin County)",
+   "title": "Registered Nurse, Correctional Facility (Psychiatric In Patient-PIP), Permanent Full Time (CalCareers JC-543713, position 095-213-9275-XXX)",
+   "location": "",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543713",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": "2027-01-06T00:00:00-08:00",
+   "close_source": "CalCareers JC-543713, read 2026-12-24 08:40 and 21:10 PT: \"Final Filing Date: 1/6/2027\" (no clock time; start of day assumed, act by Tue 1/5)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "std678"
    ],
    "last_seen_live": true,
    "new_grad_window": false,
