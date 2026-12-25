@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T07:20:17Z",
+ "generated_at": "2026-12-25T08:32:47Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -48828,6 +48828,56 @@
     "std678"
    ],
    "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-momentum-csu-rn-30hr-nights-regis004376",
+   "employer": "Momentum for Health (San Jose)",
+   "title": "REGISTERED NURSE - CSU 30hrs/week (Sun-Tue 10 pm-8 am, awake)",
+   "location": "",
+   "url": "https://recruiting.ultipro.com/MOM1000MFMH/JobBoard/53040afd-825c-446f-a738-19051ad66802/OpportunityDetail?opportunityId=82dac951-43ac-47b0-bd9b-4a86be76f2aa",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "no close date on the employer's UltiPro posting (rolling)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-12-bacs-sobering-center-rn-overnight-hayward",
+   "employer": "Bay Area Community Services (BACS), Regis Recovery Unit, Hayward",
+   "title": "Sobering center Nurse/Overnight (LVN or RN) (Trakstar fk0z4ro)",
+   "location": "",
+   "url": "https://bayareacs.hire.trakstar.com/jobs/fk0z4ro",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "no close date on the employer's Trakstar posting (rolling)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "resume",
+    "cover_letter"
+   ],
+   "last_seen_live": null,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
