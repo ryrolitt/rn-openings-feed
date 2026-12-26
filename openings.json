@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T00:17:22Z",
+ "generated_at": "2026-12-26T03:12:12Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -45267,19 +45267,6 @@
    "source": "providence",
    "kind": "posting",
    "found_at": "2026-06-01T21:05:36Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:440e0dac45ed648677cbd2e4",
-   "employer": "Veterans Health Administration",
-   "title": "Registered Nurse (Informaticist)",
-   "location": "Location Negotiable After Selection",
-   "url": "https://www.usajobs.gov:443/job/871209200",
-   "source": "usajobs",
-   "kind": "posting",
-   "found_at": "2026-06-01T15:30:40Z",
    "bh_tag": false,
    "tier": null,
    "tracked": false
