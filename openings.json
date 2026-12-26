@@ -1,8 +1,45 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T04:18:06Z",
+ "generated_at": "2026-12-26T23:19:32Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:ga:1c2c2701115b7374e7d6",
+   "employer": "Santa Clara Valley Medical Center Rn Residency",
+   "title": "OPEN NOW: New grad RN residency window, Santa Clara Valley Medical Center Rn Residency: accepting applications [pointer: verify on the hospital's page]",
+   "location": "Bay Area, CA",
+   "url": "https://nursegradalert.com/programs/santa-clara-valley-medical-center-rn-residency#opened-20261226",
+   "source": "gmail_alerts",
+   "kind": "announcement",
+   "found_at": "2026-12-26T17:10:10Z",
+   "bh_tag": false,
+   "tier": "A",
+   "tracked": false
+  },
+  {
+   "id": "find:AE215FA97D084E4E9BB16E6E90D86FD3",
+   "employer": "Providence",
+   "title": "Advanced Specialty Staff RN - Chemotherapy",
+   "location": "Petaluma, CA",
+   "url": "https://providence.jobs/petaluma-ca/advanced-specialty-staff-rn-chemotherapy/AE215FA97D084E4E9BB16E6E90D86FD3/job/",
+   "source": "providence",
+   "kind": "posting",
+   "found_at": "2026-12-26T15:30:07Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "2 years of RN experience.",
+    "behavioral_health": false,
+    "employment_type": "Full time",
+    "work_city": "Petaluma",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-26T15:33:12Z"
+   }
+  },
   {
    "id": "find:mon:90eaf88dd41e5a7c8419",
    "employer": "Santa Clara Valley Medical Center",
@@ -26676,7 +26713,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-26T04:17:08Z",
+   "window_checked_at": "2026-12-26T22:16:36Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -42968,7 +43005,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-26T04:17:08Z",
+   "window_checked_at": "2026-12-26T22:16:36Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43001,7 +43038,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-26T04:17:09Z",
+   "window_checked_at": "2026-12-26T22:16:36Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43034,7 +43071,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-26T04:17:11Z",
+   "window_checked_at": "2026-12-26T22:16:38Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -45246,32 +45283,6 @@
    "tracked": false
   },
   {
-   "id": "find:c3b2735bb8970659c4a5f417",
-   "employer": "stanford_health",
-   "title": "Certified Registered Nurse Anesthetist - Relief",
-   "location": "PALO ALTO, California, United States of America",
-   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2546288/Certified-Registered-Nurse-Anesthetist-Relief",
-   "source": "stanford_health",
-   "kind": "posting",
-   "found_at": "2026-06-02T05:31:04Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:432800",
-   "employer": "Providence",
-   "title": "RN - Medical Surgical ICU - Full Time Night",
-   "location": "Napa, CA",
-   "url": "https://providence.jobs/napa-ca/rn-medical-surgical-icu-full-time-night/263E80378ED3401CAD4743B93EF915F9/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-01T21:05:36Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
    "id": "tracked:2027-spring-el-camino-newgrad",
    "employer": "El Camino Health",
    "title": "New Grad Nurse Residency Program, R00018031 (Med/Surg, Oncology, Telemetry, Tele-Stroke, Float Pool; program starts March 29, 2027); sibling ER req R00018032",
@@ -45437,7 +45448,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-26T04:17:07Z"
+   "window_checked_at": "2026-12-26T22:16:35Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -45885,7 +45896,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-26T04:17:07Z"
+   "window_checked_at": "2026-12-26T22:16:35Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
@@ -46079,7 +46090,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-26T04:17:07Z"
+   "window_checked_at": "2026-12-26T22:16:35Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
@@ -46404,7 +46415,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-26T04:17:08Z"
+   "window_checked_at": "2026-12-26T22:16:36Z"
   },
   {
    "id": "tracked:2026-sf-dph-phn-2830",
@@ -47206,7 +47217,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-26T04:17:09Z"
+   "window_checked_at": "2026-12-26T22:16:37Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
@@ -47780,7 +47791,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-26T04:17:10Z"
+   "window_checked_at": "2026-12-26T22:16:37Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -47802,7 +47813,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-26T04:17:10Z"
+   "window_checked_at": "2026-12-26T22:16:38Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
