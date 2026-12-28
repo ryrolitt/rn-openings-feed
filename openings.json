@@ -1,8 +1,56 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T23:19:32Z",
+ "generated_at": "2026-12-28T15:39:55Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:R2662885",
+   "employer": "stanford_health",
+   "title": "Clinical Nurse II (RN) - Wound Care OPC - Relief (LA&B)",
+   "location": "REDWOOD CITY, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662885",
+   "source": "stanford_health",
+   "kind": "posting",
+   "found_at": "2026-12-27T15:30:16Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "Redwood City",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-27T15:32:58Z"
+   }
+  },
+  {
+   "id": "find:R2662929",
+   "employer": "stanford_health",
+   "title": "Relief B - Clinical Nurse (RN), Thoracic Oncology - 8HR Days .40",
+   "location": "PALO ALTO, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662929",
+   "source": "stanford_health",
+   "kind": "posting",
+   "found_at": "2026-12-27T15:30:16Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "Preferred Qualifications: 1 year of related outpatient or inpatient RN experience",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "PALO ALTO",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-27T15:33:01Z"
+   }
+  },
   {
    "id": "find:ga:1c2c2701115b7374e7d6",
    "employer": "Santa Clara Valley Medical Center Rn Residency",
@@ -26713,7 +26761,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-26T22:16:36Z",
+   "window_checked_at": "2026-12-28T15:16:40Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43005,7 +43053,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-26T22:16:36Z",
+   "window_checked_at": "2026-12-28T15:16:40Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43038,7 +43086,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-26T22:16:36Z",
+   "window_checked_at": "2026-12-28T15:16:41Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43071,7 +43119,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-26T22:16:38Z",
+   "window_checked_at": "2026-12-28T15:16:42Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -45205,84 +45253,6 @@
    "tracked": false
   },
   {
-   "id": "find:dc43f638089faee8721f6291",
-   "employer": "stanford_health",
-   "title": "Clinical Nurse (RN), BMT/CT Clinic - 8HR Days 0.8",
-   "location": "PALO ALTO, California, United States of America",
-   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2656452/Clinical-Nurse-RN-BMT-CT-Clinic-8HR-Days-0-8",
-   "source": "stanford_health",
-   "kind": "posting",
-   "found_at": "2026-06-03T16:10:46Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:434340",
-   "employer": "Providence",
-   "title": "RN - Electrocardiogram- Part Time Day",
-   "location": "Napa, CA",
-   "url": "https://providence.jobs/napa-ca/rn-electrocardiogram-part-time-day/8D558F2CA54B4F27B9F16E8123CD3FA1/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-03T01:25:24Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:6c02be19d25f0e0808394c03",
-   "employer": "uc_aggregator",
-   "title": "Hematology/Oncology Clinical Nurse Specialist",
-   "location": "San Francisco Medical Center",
-   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=6495&siteid=5861&jobid=3709310",
-   "source": "uc_aggregator",
-   "kind": "posting",
-   "found_at": "2026-06-02T09:13:12Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:95426629936",
-   "employer": "dignity",
-   "title": "RN Labor Delivery",
-   "location": "Redwood City, CA",
-   "url": "https://careers-commonspirit.icims.com/jobs/474671/login",
-   "source": "dignity",
-   "kind": "posting",
-   "found_at": "2026-06-02T05:38:31Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:95426629904",
-   "employer": "dignity",
-   "title": "RN Labor Delivery",
-   "location": "Redwood City, CA",
-   "url": "https://careers-commonspirit.icims.com/jobs/474669/login",
-   "source": "dignity",
-   "kind": "posting",
-   "found_at": "2026-06-02T05:38:31Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:95739618192",
-   "employer": "dignity",
-   "title": "RN Cardiac Telemetry EXPERIENCED",
-   "location": "Redwood City, CA",
-   "url": "https://careers-commonspirit.icims.com/jobs/475718/login",
-   "source": "dignity",
-   "kind": "posting",
-   "found_at": "2026-06-02T05:38:31Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
    "id": "tracked:2027-spring-el-camino-newgrad",
    "employer": "El Camino Health",
    "title": "New Grad Nurse Residency Program, R00018031 (Med/Surg, Oncology, Telemetry, Tele-Stroke, Float Pool; program starts March 29, 2027); sibling ER req R00018032",
@@ -45448,7 +45418,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-26T22:16:35Z"
+   "window_checked_at": "2026-12-28T15:16:39Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -45896,7 +45866,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-26T22:16:35Z"
+   "window_checked_at": "2026-12-28T15:16:39Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
@@ -46090,7 +46060,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-26T22:16:35Z"
+   "window_checked_at": "2026-12-28T15:16:39Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
@@ -46415,7 +46385,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-26T22:16:36Z"
+   "window_checked_at": "2026-12-28T15:16:40Z"
   },
   {
    "id": "tracked:2026-sf-dph-phn-2830",
@@ -46838,7 +46808,7 @@
    "required_docs": [
     "resume"
    ],
-   "last_seen_live": true,
+   "last_seen_live": false,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -47217,7 +47187,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-26T22:16:37Z"
+   "window_checked_at": "2026-12-28T15:16:41Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
@@ -47791,7 +47761,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-26T22:16:37Z"
+   "window_checked_at": "2026-12-28T15:16:41Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -47813,7 +47783,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-26T22:16:38Z"
+   "window_checked_at": "2026-12-28T15:16:41Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
