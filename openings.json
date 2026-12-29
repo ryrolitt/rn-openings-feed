@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T21:19:41Z",
+ "generated_at": "2026-12-29T23:11:21Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -45186,85 +45186,6 @@
    "window_checked_at": null
   },
   {
-   "id": "tracked:2026-08-providence-qvmc-napa-newgrad",
-   "employer": "Providence Queen of the Valley Medical Center (Napa)",
-   "title": "RN Resident - Multiple Specialties - QVMC AUG 2026",
-   "location": "Napa, CA",
-   "url": "https://providence.jobs/napa-ca/rn-resident-multiple-specialties-qvmc-aug-2026/6D97DAE1BF164E978953B5F5C14E6BB3/job/",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": "2026-06-13T19:02:30Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_no_stated_deadline",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume",
-    "lor_x1_min",
-    "transcript"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "find:439825",
-   "employer": "Providence",
-   "title": "RN - Surgery General - Part Time Day",
-   "location": "Napa, CA",
-   "url": "https://providence.jobs/napa-ca/rn-surgery-general-part-time-day/E11416953AA94298A474675F8A1C6743/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-13T19:02:30Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:439508",
-   "employer": "Providence",
-   "title": "RN - Skilled Nursing HH - Per Diem Day",
-   "location": "Healdsburg, CA",
-   "url": "https://providence.jobs/healdsburg-ca/rn-skilled-nursing-hh-per-diem-day/D500CDB529EB4B768E57438C79FA4368/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-11T22:07:45Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:439507",
-   "employer": "Providence",
-   "title": "RN - Skilled Nursing HH - FT Evening",
-   "location": "Healdsburg, CA",
-   "url": "https://providence.jobs/healdsburg-ca/rn-skilled-nursing-hh-ft-evening/A8FD8341911742E78EAFF34ACE0D6BB0/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-11T22:07:45Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:96274252768",
-   "employer": "dignity",
-   "title": "RN Med Surg",
-   "location": "Redwood City, CA",
-   "url": "https://careers-commonspirit.icims.com/jobs/477547/login",
-   "source": "dignity",
-   "kind": "posting",
-   "found_at": "2026-06-11T01:26:13Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
    "id": "tracked:2027-spring-el-camino-newgrad",
    "employer": "El Camino Health",
    "title": "New Grad Nurse Residency Program, R00018031 (Med/Surg, Oncology, Telemetry, Tele-Stroke, Float Pool; program starts March 29, 2027); sibling ER req R00018032",
@@ -45484,6 +45405,33 @@
     "lor_x3",
     "transcript",
     "bls"
+   ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-08-providence-qvmc-napa-newgrad",
+   "employer": "Providence Queen of the Valley Medical Center (Napa)",
+   "title": "RN Resident - Multiple Specialties - QVMC AUG 2026",
+   "location": "",
+   "url": "https://providence.jobs/napa-ca/rn-resident-multiple-specialties-qvmc-aug-2026/6D97DAE1BF164E978953B5F5C14E6BB3/job/",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_no_stated_deadline",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume",
+    "lor_x1_min",
+    "transcript"
    ],
    "last_seen_live": true,
    "new_grad_window": false,
