@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T16:19:50Z",
+ "generated_at": "2026-12-29T17:10:35Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -45291,19 +45291,6 @@
    "tracked": false
   },
   {
-   "id": "find:439006",
-   "employer": "Providence",
-   "title": "RN - Medical Surgical ICU - Full Time Evening",
-   "location": "Santa Rosa, CA",
-   "url": "https://providence.jobs/santa-rosa-ca/rn-medical-surgical-icu-full-time-evening/12FCD598A2AC419B84A3920ACF26CBDF/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-10T13:45:41Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
    "id": "tracked:2027-spring-el-camino-newgrad",
    "employer": "El Camino Health",
    "title": "New Grad Nurse Residency Program, R00018031 (Med/Surg, Oncology, Telemetry, Tele-Stroke, Float Pool; program starts March 29, 2027); sibling ER req R00018032",
@@ -48967,6 +48954,31 @@
     "resume"
    ],
    "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-auto-bay-area-community-services-bacs-rn-nurse-trainer-compliance-03512eaa",
+   "employer": "Bay Area Community Services (BACS)",
+   "title": "RN Nurse Trainer Compliance Specialist, Behavioral Health (Oakland, CA)",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4505597608",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": null,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
