@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T20:18:20Z",
+ "generated_at": "2026-12-29T21:14:23Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -45260,32 +45260,6 @@
    "source": "dignity",
    "kind": "posting",
    "found_at": "2026-06-11T01:26:13Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:JR0017609",
-   "employer": "john_muir",
-   "title": "RN - CMC Cardiac Catheterization Services/Pre-Post - Per Diem - 8 Hour - Variable Shift - CNA",
-   "location": "Concord",
-   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---CMC-Cardiac-Catheterization-Services-Pre-Post---Per-Diem---8-Hour---Variable-Shift---CNA_JR0017609",
-   "source": "john_muir",
-   "kind": "posting",
-   "found_at": "2026-06-11T01:25:33Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:JR0017608",
-   "employer": "john_muir",
-   "title": "RN - BHC Inpatient Multi-Service - Full Time - 8 Hour - PMs - CNAB",
-   "location": "Concord",
-   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Inpatient-Multi-Service---Full-Time---8-Hour---PMs---CNAB_JR0017608",
-   "source": "john_muir",
-   "kind": "posting",
-   "found_at": "2026-06-10T20:50:29Z",
    "bh_tag": false,
    "tier": null,
    "tracked": false
