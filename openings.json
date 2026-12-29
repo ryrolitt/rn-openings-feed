@@ -1,8 +1,21 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T15:39:55Z",
+ "generated_at": "2026-12-29T08:41:20Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:ga:3a300ba664bfe3fe4134",
+   "employer": "Santa Clara Valley Medical Center",
+   "title": "New grad RN residency window, Santa Clara Valley Medical Center: closes Jan 11, 2027 [pointer: verify on the hospital's page]",
+   "location": "San Jose, CA",
+   "url": "https://nursegradalert.com/programs/santa-clara-valley-medical-center-rn-residency#closes-jan-11-2027",
+   "source": "gmail_alerts",
+   "kind": "announcement",
+   "found_at": "2026-12-28T17:10:10Z",
+   "bh_tag": false,
+   "tier": "A",
+   "tracked": false
+  },
   {
    "id": "find:R2662885",
    "employer": "stanford_health",
@@ -2300,41 +2313,6 @@
    }
   },
   {
-   "id": "tracked:2026-12-stanford-r2662375",
-   "employer": "Stanford Health Care (Redwood City, 420 Broadway)",
-   "title": "Clinical Nurse - RWC OP Endoscopy (FT, 10-hour days) (R2662375)",
-   "location": "REDWOOD CITY, California, United States of America",
-   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662375",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": "2026-12-22T15:30:17Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
-   "screen": {
-    "new_grad_ok": true,
-    "experience_years_required": 0,
-    "experience_quote": "",
-    "behavioral_health": false,
-    "employment_type": "",
-    "work_city": "Redwood City",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-22T15:35:03Z"
-   }
-  },
-  {
    "id": "find:R2662384",
    "employer": "stanford_health",
    "title": "Clinical Nurse (RN) - ENT/Plastics (AAU H1) - 0.9 FTE, 12-HR, Night Shifts",
@@ -2380,6 +2358,30 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-22T15:34:47Z"
+   }
+  },
+  {
+   "id": "find:R2662375",
+   "employer": "stanford_health",
+   "title": "Clinical Nurse - RWC OP Endoscopy (Full-Time, 10-Hour Day Shifts)",
+   "location": "REDWOOD CITY, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662375",
+   "source": "stanford_health",
+   "kind": "posting",
+   "found_at": "2026-12-22T15:30:17Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "Redwood City",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-22T15:35:03Z"
    }
   },
   {
@@ -26761,7 +26763,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-28T15:16:40Z",
+   "window_checked_at": "2026-12-29T06:16:24Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43053,7 +43055,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-28T15:16:40Z",
+   "window_checked_at": "2026-12-29T06:16:24Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43086,7 +43088,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-28T15:16:41Z",
+   "window_checked_at": "2026-12-29T06:16:24Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43119,7 +43121,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-28T15:16:42Z",
+   "window_checked_at": "2026-12-29T06:16:26Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -45214,45 +45216,6 @@
    "tracked": false
   },
   {
-   "id": "find:983984d5616911ff49311737",
-   "employer": "sutter",
-   "title": "Team RN, Hospice",
-   "location": "San Francisco, California, United States of America",
-   "url": "https://jobs.sutterhealth.org/us/en/job/R-131903/Team-RN-Hospice",
-   "source": "sutter",
-   "kind": "posting",
-   "found_at": "2026-06-04T04:24:35Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:0d8a6785453376dc9eec294f",
-   "employer": "stanford_health",
-   "title": "Clinical Nurse (RN), Infusion Treatment Area – 10hr Rotating 1.0",
-   "location": "SAN JOSE, California, United States of America",
-   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2656590/Clinical-Nurse-RN-Infusion-Treatment-Area-10hr-Rotating-1-0",
-   "source": "stanford_health",
-   "kind": "posting",
-   "found_at": "2026-06-04T00:19:01Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:JR0017531",
-   "employer": "john_muir",
-   "title": "RN - WCMC Mother/Baby - Part Time - 8 Hour - Nights",
-   "location": "Walnut Creek",
-   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Walnut-Creek/RN---WCMC-Mother-Baby---Part-Time---8-Hour---Nights_JR0017531",
-   "source": "john_muir",
-   "kind": "posting",
-   "found_at": "2026-06-04T00:18:47Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
    "id": "tracked:2027-spring-el-camino-newgrad",
    "employer": "El Camino Health",
    "title": "New Grad Nurse Residency Program, R00018031 (Med/Surg, Oncology, Telemetry, Tele-Stroke, Float Pool; program starts March 29, 2027); sibling ER req R00018032",
@@ -45418,7 +45381,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-28T15:16:39Z"
+   "window_checked_at": "2026-12-29T06:16:23Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -45866,7 +45829,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-28T15:16:39Z"
+   "window_checked_at": "2026-12-29T06:16:23Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
@@ -46060,7 +46023,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-28T15:16:39Z"
+   "window_checked_at": "2026-12-29T06:16:24Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
@@ -46385,7 +46348,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-28T15:16:40Z"
+   "window_checked_at": "2026-12-29T06:16:24Z"
   },
   {
    "id": "tracked:2026-sf-dph-phn-2830",
@@ -47187,7 +47150,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-28T15:16:41Z"
+   "window_checked_at": "2026-12-29T06:16:25Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
@@ -47761,7 +47724,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-28T15:16:41Z"
+   "window_checked_at": "2026-12-29T06:16:25Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -47783,7 +47746,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-28T15:16:41Z"
+   "window_checked_at": "2026-12-29T06:16:26Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
@@ -48815,7 +48778,7 @@
     "resume",
     "cover_letter"
    ],
-   "last_seen_live": false,
+   "last_seen_live": true,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
