@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T01:13:39Z",
+ "generated_at": "2026-12-30T02:05:30Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -2799,42 +2799,6 @@
    }
   },
   {
-   "id": "tracked:2026-12-john-muir-bhc-psych-inpatient-ft-pms-jr0018125",
-   "employer": "John Muir Health (Behavioral Health Center, Concord)",
-   "title": "RN - BHC Psychiatric Services - Inpatient - Full Time - 8 Hour - PMs - CNAB (JR0018125, posted 12/17)",
-   "location": "Concord",
-   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Psychiatric-Services---Inpatient---Full-Time---8-Hour---PMs---CNAB_JR0018125-1",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": "2026-12-20T15:30:13Z",
-   "bh_tag": true,
-   "tier": null,
-   "tracked": true,
-   "close_at": "2026-12-23T00:00:00-08:00",
-   "close_source": "John Muir Health Workday CXS job detail for JR0018125, field jobPostingEndDateAsText 'End Date: December 23, 2026', read 2026-12-20 08:48 PT",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
-   "screen": {
-    "new_grad_ok": true,
-    "experience_years_required": 0,
-    "experience_quote": "",
-    "behavioral_health": true,
-    "employment_type": "Full Time",
-    "work_city": "Concord",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-20T15:33:31Z"
-   }
-  },
-  {
    "id": "find:JR0018148",
    "employer": "john_muir",
    "title": "RN - WCMC Neuro/Trauma ICU - Full Time - 12 Hour - Nights",
@@ -2853,6 +2817,30 @@
     "behavioral_health": false,
     "employment_type": "full-time",
     "work_city": "Walnut Creek",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-20T15:33:31Z"
+   }
+  },
+  {
+   "id": "find:JR0018125",
+   "employer": "john_muir",
+   "title": "RN - BHC Psychiatric Services - Inpatient - Full Time - 8 Hour - PMs - CNAB",
+   "location": "Concord",
+   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Psychiatric-Services---Inpatient---Full-Time---8-Hour---PMs---CNAB_JR0018125-1",
+   "source": "john_muir",
+   "kind": "posting",
+   "found_at": "2026-12-20T15:30:13Z",
+   "bh_tag": true,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": true,
+    "employment_type": "Full Time",
+    "work_city": "Concord",
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-20T15:33:31Z"
@@ -47635,31 +47623,6 @@
    "required_docs": [
     "resume",
     "cover_letter"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null
-  },
-  {
-   "id": "tracked:2026-auto-john-muir-health-rn-bhc-psychiatric-services-inpatient-per-d-1cb05259",
-   "employer": "John Muir Health",
-   "title": "RN - BHC Psychiatric Services - Inpatient - Per Diem - 8 Hour - Variable Shifts (JR0018055, Concord)",
-   "location": "",
-   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Psychiatric-Services---Inpatient---Per-Diem---8-Hour---Variable-Shifts_JR0018055",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": null,
-   "bh_tag": null,
-   "tier": null,
-   "tracked": true,
-   "close_at": "2026-12-01T00:00:00-08:00",
-   "close_source": "John Muir Workday CXS JSON for JR0018055 (jmh.wd5.myworkdayjobs.com/wday/cxs/jmh/JohnMuirHealthCareers/job/Concord/..._JR0018055), field jobPostingInfo.endDate '2026-12-01', read 2026-11-22 14:15 PT. Workday gives a date with no time: treated as start of 12/1, act by Mon 11/30.",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "cover_letter",
-    "resume"
    ],
    "last_seen_live": true,
    "new_grad_window": false,
