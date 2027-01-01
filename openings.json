@@ -1,8 +1,241 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T09:16:36Z",
+ "generated_at": "2027-01-01T12:58:47Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:ga:02a9fd1406ec8a678e75",
+   "employer": "(see employer page)",
+   "title": "(see employer page)",
+   "location": "Bay Area, CA",
+   "url": "https://nursegradalert.com/programs/sutter-health-bay-area-new-grad-rn#opened-20261231",
+   "source": "gmail_alerts",
+   "kind": "announcement",
+   "found_at": "2026-12-31T21:10:10Z",
+   "bh_tag": false,
+   "tier": "A",
+   "tracked": false
+  },
+  {
+   "id": "find:6089",
+   "employer": "NorthBay Health",
+   "title": "Clinical Nurse II - NBMC Mother Baby Unit (Per Diem, Day)",
+   "location": "Fairfield, CA, United States",
+   "url": "https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6089",
+   "source": "northbay",
+   "kind": "posting",
+   "found_at": "2026-12-31T15:30:39Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "At least six months of RN acute care experience or six months of same day surgical experience.",
+    "behavioral_health": false,
+    "employment_type": "Per Diem",
+    "work_city": "Fairfield",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-31T15:32:56Z"
+   }
+  },
+  {
+   "id": "find:6147",
+   "employer": "NorthBay Health",
+   "title": "Clinical Nurse II - VCVH 1 West Acute Care (Per Diem, Evening)",
+   "location": "Vacaville, CA, United States",
+   "url": "https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6147",
+   "source": "northbay",
+   "kind": "posting",
+   "found_at": "2026-12-31T15:30:39Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0.5,
+    "experience_quote": "Six months acute care RN experience required",
+    "behavioral_health": false,
+    "employment_type": "Per Diem",
+    "work_city": "Vacaville",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-31T15:33:00Z"
+   }
+  },
+  {
+   "id": "find:2260184",
+   "employer": "alameda_health",
+   "title": "CN II - Ambulatory Clinic Nurse",
+   "location": "Oakland, CA, United States",
+   "url": "https://alameda-health-system-careers.hctsportals.com/jobs/2260184-cn-ii-ambulatory-clinic-nurse",
+   "source": "alameda_health",
+   "kind": "posting",
+   "found_at": "2026-12-31T15:30:37Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:2260104",
+   "employer": "alameda_health",
+   "title": "CN II - Ambulatory Procedural Nurse",
+   "location": "Oakland, CA, United States",
+   "url": "https://alameda-health-system-careers.hctsportals.com/jobs/2260104-cn-ii-ambulatory-procedural-nurse",
+   "source": "alameda_health",
+   "kind": "posting",
+   "found_at": "2026-12-31T15:30:37Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:R-147279",
+   "employer": "sutter",
+   "title": "Staff Nurse II, FBC-NICU",
+   "location": "Burlingame, California, United States of America",
+   "url": "https://jobs.sutterhealth.org/us/en/job/R-147279",
+   "source": "sutter",
+   "kind": "posting",
+   "found_at": "2026-12-31T15:30:15Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: Two years of recent experience working in NICU",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "Burlingame",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-31T15:33:13Z"
+   }
+  },
+  {
+   "id": "find:R-147315",
+   "employer": "sutter",
+   "title": "Staff Nurse II, FBC-NICU",
+   "location": "Burlingame, California, United States of America",
+   "url": "https://jobs.sutterhealth.org/us/en/job/R-147315",
+   "source": "sutter",
+   "kind": "posting",
+   "found_at": "2026-12-31T15:30:15Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "TYPICAL EXPERIENCE: Two years of recent experience working in NICU",
+    "behavioral_health": false,
+    "employment_type": "part-time",
+    "work_city": "Burlingame",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-31T15:33:13Z"
+   }
+  },
+  {
+   "id": "find:R2662659",
+   "employer": "stanford_health",
+   "title": "Relief B Clinical Nurse (RN), Digestive Health Infusion Clinic/Procedures - .40 FTE, Days (08HR)",
+   "location": "REDWOOD CITY, California, United States of America; EMERYVILLE, California, United States of America; SAN JOSE, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2662659",
+   "source": "stanford_health",
+   "kind": "posting",
+   "found_at": "2026-12-31T15:30:13Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": true,
+    "experience_years_required": 0,
+    "experience_quote": "",
+    "behavioral_health": false,
+    "employment_type": "Part-time",
+    "work_city": "Redwood City",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-31T15:33:14Z"
+   }
+  },
+  {
+   "id": "find:105264326464",
+   "employer": "lucile_packard",
+   "title": "Clinical Nurse II, Neonatal ICU",
+   "location": "Palo Alto, CA",
+   "url": "https://careers.stanfordchildrens.org/job/palo-alto/clinical-nurse-ii-neonatal-icu/47520/105264326464",
+   "source": "lucile_packard",
+   "kind": "posting",
+   "found_at": "2026-12-31T15:30:12Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1.5,
+    "experience_quote": "Experience: Minimum 1.5 years of recent neonatal nursing experience in a level III NICU required.",
+    "behavioral_health": false,
+    "employment_type": "Full time",
+    "work_city": "Palo Alto",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-31T15:33:17Z"
+   }
+  },
+  {
+   "id": "find:105267293040",
+   "employer": "kaiser",
+   "title": "Staff Nurse II",
+   "location": "Oakland, CA, Onsite, Regular, Call-in/On-Call, Day shift, 1 hours",
+   "url": "https://www.kaiserpermanentejobs.org/job/oakland/staff-nurse-ii/641/105267293040",
+   "source": "kaiser",
+   "kind": "posting",
+   "found_at": "2026-12-31T15:30:11Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:1BF41A2507F94F688021475861253991",
+   "employer": "Providence",
+   "title": "Care Manager RN - Per Diem - Day",
+   "location": "Petaluma, CA",
+   "url": "https://providence.jobs/petaluma-ca/care-manager-rn-per-diem-day/1BF41A2507F94F688021475861253991/job/",
+   "source": "providence",
+   "kind": "posting",
+   "found_at": "2026-12-31T15:30:08Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "Two (2) years acute care clinical or comparative experience.",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-31T15:33:24Z"
+   }
+  },
+  {
+   "id": "find:898313900",
+   "employer": "Veterans Health Administration",
+   "title": "Nurse (Clinical Risk Management Officer)",
+   "location": "Location Negotiable After Selection",
+   "url": "https://www.usajobs.gov:443/job/898313900",
+   "source": "usajobs",
+   "kind": "posting",
+   "found_at": "2026-12-31T15:30:07Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
   {
    "id": "find:12608",
    "employer": "UCSF Health",
@@ -1630,42 +1863,6 @@
    }
   },
   {
-   "id": "tracked:2026-12-el-camino-bh-acute-per-diem-days-r00018344",
-   "employer": "El Camino Health",
-   "title": "Clinical Nurse II, Per Diem Days, Behavioral Health Acute (R00018344, Mountain View)",
-   "location": "Mountain View, CA",
-   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/Mountain-View-CA/Clinical-Nurse-II---Per-Diem---Days---Behavioral-Health---Acute---MV_R00018344",
-   "source": "tracked",
-   "kind": "posting",
-   "found_at": "2026-12-23T15:30:43Z",
-   "bh_tag": true,
-   "tier": null,
-   "tracked": true,
-   "close_at": null,
-   "close_source": "rolling_direct_hire (no end date on the Workday posting, CXS read 2026-12-23 08:49 PT)",
-   "date_verified_at": null,
-   "license_by": null,
-   "required_docs": [
-    "resume",
-    "cover_letter"
-   ],
-   "last_seen_live": true,
-   "new_grad_window": false,
-   "window_state": null,
-   "window_checked_at": null,
-   "screen": {
-    "new_grad_ok": false,
-    "experience_years_required": 0,
-    "experience_quote": "Must have recent one (1) year clinical nursing experience in area of specialty preferred.",
-    "behavioral_health": true,
-    "employment_type": "Per diem",
-    "work_city": "Mountain View",
-    "restricted_to_internal": false,
-    "deadline_verbatim": "",
-    "checked_at": "2026-12-23T15:33:59Z"
-   }
-  },
-  {
    "id": "find:R00018293",
    "employer": "el_camino",
    "title": "Clinical Nurse II - FT - Radiation Oncology @ MV",
@@ -1783,6 +1980,30 @@
     "restricted_to_internal": false,
     "deadline_verbatim": "",
     "checked_at": "2026-12-23T15:33:55Z"
+   }
+  },
+  {
+   "id": "find:R00018344",
+   "employer": "el_camino",
+   "title": "Clinical Nurse II - Per Diem - Days - Behavioral Health - Acute @ MV",
+   "location": "Mountain View, CA",
+   "url": "https://ech.wd5.myworkdayjobs.com/ech/job/Mountain-View-CA/Clinical-Nurse-II---Per-Diem---Days---Behavioral-Health---Acute---MV_R00018344",
+   "source": "el_camino",
+   "kind": "posting",
+   "found_at": "2026-12-23T15:30:43Z",
+   "bh_tag": true,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "Must have recent one (1) year clinical nursing experience in area of specialty preferred.",
+    "behavioral_health": true,
+    "employment_type": "Per diem",
+    "work_city": "Mountain View",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2026-12-23T15:33:59Z"
    }
   },
   {
@@ -27405,7 +27626,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-31T08:17:19Z",
+   "window_checked_at": "2027-01-01T09:16:24Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43697,7 +43918,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-31T08:17:19Z",
+   "window_checked_at": "2027-01-01T09:16:23Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43730,7 +43951,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-31T08:17:20Z",
+   "window_checked_at": "2027-01-01T09:16:27Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43763,7 +43984,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-31T08:17:22Z",
+   "window_checked_at": "2027-01-01T09:16:29Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -45011,240 +45232,6 @@
    "tracked": false
   },
   {
-   "id": "find:87373809632",
-   "employer": "dignity",
-   "title": "RN Labor and Delivery",
-   "location": "Redwood City, CA",
-   "url": "https://careers-commonspirit.icims.com/jobs/432514/login",
-   "source": "dignity",
-   "kind": "posting",
-   "found_at": "2026-07-03T00:51:45Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:JR0017684",
-   "employer": "john_muir",
-   "title": "RN - WCMC-Progressive Care/Step Down - Full Time - 12 Hour - Nights",
-   "location": "Walnut Creek",
-   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Walnut-Creek/RN---WCMC-Progressive-Care-Step-Down---Full-Time---12-Hour---Nights_JR0017684",
-   "source": "john_muir",
-   "kind": "posting",
-   "found_at": "2026-07-02T20:45:52Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:6fb6e14181461870a2eeb056",
-   "employer": "stanford_health",
-   "title": "Clinical Nurse (RN), ICU Float Pool - 12hr Days .90",
-   "location": "PALO ALTO, California, United States of America",
-   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2656836/Clinical-Nurse-RN-ICU-Float-Pool-12hr-Days-90",
-   "source": "stanford_health",
-   "kind": "posting",
-   "found_at": "2026-07-02T00:23:34Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:440346",
-   "employer": "Providence",
-   "title": "RN - Skilled Nursing Care - PT Day",
-   "location": "Healdsburg, CA",
-   "url": "https://providence.jobs/healdsburg-ca/rn-skilled-nursing-care-pt-day/8E2678F0520847D9ADCD76861544EBF4/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-07-01T21:20:38Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:d685ac32fb0a5269a1e51798",
-   "employer": "Veterans Health Administration",
-   "title": "ASU/PACU Registered Nurse",
-   "location": "San Francisco, California",
-   "url": "https://www.usajobs.gov:443/job/874991800",
-   "source": "usajobs",
-   "kind": "posting",
-   "found_at": "2026-07-01T12:07:55Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:440425",
-   "employer": "Providence",
-   "title": "RN - NICU - Full Time Evening",
-   "location": "Santa Rosa, CA",
-   "url": "https://providence.jobs/santa-rosa-ca/rn-nicu-full-time-evening/78B97E72924C41D8BD456519CEBD0E55/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-07-01T05:01:06Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:3743990013855486",
-   "employer": "SF DPH (City and County of San Francisco)",
-   "title": "Per Diem Registered Nurse - (All Specialties) - DPH - (P103)",
-   "location": "San Francisco, CA, United States",
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990013855486",
-   "source": "sf_dph",
-   "kind": "posting",
-   "found_at": "2026-06-30T15:46:34Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:3743990013855446",
-   "employer": "SF DPH (City and County of San Francisco)",
-   "title": "Registered Nurse [Experienced Nurses] (2320) - Citywide - H00083",
-   "location": "San Francisco, California, United States",
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990013855446",
-   "source": "sf_dph",
-   "kind": "posting",
-   "found_at": "2026-06-30T15:46:34Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:443087",
-   "employer": "Providence",
-   "title": "RN - Rehab - PART TIME",
-   "location": "Napa, CA",
-   "url": "https://providence.jobs/napa-ca/rn-rehab-part-time/7ADB453C4D01478390132C7BF660105B/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-30T00:57:05Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:443096",
-   "employer": "Providence",
-   "title": "RN - Rehab - PER DIEM",
-   "location": "Napa, CA",
-   "url": "https://providence.jobs/napa-ca/rn-rehab-per-diem/073B93492EB24BC98CEBB4D66B889630/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-30T00:57:05Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:oHboAfwA",
-   "employer": "washington_hospital",
-   "title": "Emergency Department (ED) RN Full Time 12 Hours Days",
-   "location": "Fremont, California",
-   "url": "https://jobs.jobvite.com/washingtonhospital/job/oHboAfwA",
-   "source": "washington_hospital",
-   "kind": "posting",
-   "found_at": "2026-06-28T22:31:26Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:442647",
-   "employer": "Providence",
-   "title": "RN - Surgery - FT Night",
-   "location": "Santa Rosa, CA",
-   "url": "https://providence.jobs/santa-rosa-ca/rn-surgery-ft-night/25F7173B267F451BB4629E32A27F7818/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-28T22:29:54Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:437619",
-   "employer": "Providence",
-   "title": "RN - Medical Surgical 2C Ortho - Full Time Night",
-   "location": "Santa Rosa, CA",
-   "url": "https://providence.jobs/santa-rosa-ca/rn-medical-surgical-2c-ortho-full-time-night/7AB0A4395B914C8CA64604E6606BAB6A/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-26T01:01:18Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:438652",
-   "employer": "Providence",
-   "title": "RN - Recovery - Per Diem Day",
-   "location": "Petaluma, CA",
-   "url": "https://providence.jobs/petaluma-ca/rn-recovery-per-diem-day/EEE13E0B317C45078E2F3884AE55F914/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-26T01:01:18Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:442157",
-   "employer": "Providence",
-   "title": "RN - Gastroenterology - Full Time Day",
-   "location": "Petaluma, CA",
-   "url": "https://providence.jobs/petaluma-ca/rn-gastroenterology-full-time-day/5324D2F708BD47F88C88BF8A392DC57E/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-26T01:01:18Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:355007",
-   "employer": "UHS Behavioral Health",
-   "title": "Registered Nurse (RN) - Part Time",
-   "location": "Fremont, California",
-   "url": "https://careers-uhsinc.icims.com/jobs/355007",
-   "source": "uhs_psych",
-   "kind": "posting",
-   "found_at": "2026-06-25T19:56:25Z",
-   "bh_tag": true,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:17712_6929ff58-7cb4-44e7-91dd-e6e746e5a655",
-   "employer": "Aspen Surgery Center",
-   "title": "Operating Room Circulator RN",
-   "location": "Walnut Creek, CA",
-   "url": "https://www.vivian.com/job/17712_6929ff58-7cb4-44e7-91dd-e6e746e5a655/",
-   "source": "vivian_health",
-   "kind": "posting",
-   "found_at": "2026-06-25T18:24:06Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:440867",
-   "employer": "Providence",
-   "title": "RN - Labor and Delivery - Part Time Night",
-   "location": "Napa, CA",
-   "url": "https://providence.jobs/napa-ca/rn-labor-and-delivery-part-time-night/AC36A3BC446B4834A821CED5C94FE292/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-06-23T21:05:14Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
    "id": "tracked:2026-06-providence-srmh-ed",
    "employer": "Providence Santa Rosa Memorial Hospital",
    "title": "RN Resident - Multiple Specialties - SRMH AUG 2026 (Med-Surg 4W Tele dept; replaces ED-only req)",
@@ -45437,7 +45424,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-31T08:17:18Z"
+   "window_checked_at": "2027-01-01T09:16:22Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -45964,7 +45951,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2026-12-31T08:17:18Z"
+   "window_checked_at": "2027-01-01T09:16:23Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
@@ -46158,7 +46145,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-31T08:17:19Z"
+   "window_checked_at": "2027-01-01T09:16:23Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
@@ -46483,7 +46470,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-31T08:17:19Z"
+   "window_checked_at": "2027-01-01T09:16:23Z"
   },
   {
    "id": "tracked:2026-sf-dph-phn-2830",
@@ -47310,7 +47297,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-31T08:17:20Z"
+   "window_checked_at": "2027-01-01T09:16:27Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
@@ -47859,7 +47846,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2026-12-31T08:17:21Z"
+   "window_checked_at": "2027-01-01T09:16:28Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -47881,7 +47868,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2026-12-31T08:17:21Z"
+   "window_checked_at": "2027-01-01T09:16:28Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
@@ -48963,7 +48950,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": true,
+   "last_seen_live": false,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -48974,6 +48961,31 @@
    "title": "RN Nurse Trainer Compliance Specialist, Behavioral Health (Oakland, CA)",
    "location": "",
    "url": "https://www.linkedin.com/jobs/view/4505597608",
+   "source": "tracked",
+   "kind": "posting",
+   "found_at": null,
+   "bh_tag": null,
+   "tier": null,
+   "tracked": true,
+   "close_at": null,
+   "close_source": "rolling_direct_hire (auto-promoted; verify on posting)",
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [
+    "cover_letter",
+    "resume"
+   ],
+   "last_seen_live": true,
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null
+  },
+  {
+   "id": "tracked:2026-auto-maxim-healthcare-rn-new-graduate-nurse-c4f77dd2",
+   "employer": "Maxim Healthcare",
+   "title": "RN - New Graduate Nurse (Novato, CA)",
+   "location": "",
+   "url": "https://www.linkedin.com/jobs/view/4505377780",
    "source": "tracked",
    "kind": "posting",
    "found_at": null,
