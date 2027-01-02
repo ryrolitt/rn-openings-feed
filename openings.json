@@ -1,8 +1,143 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T14:20:13Z",
+ "generated_at": "2027-01-02T03:23:13Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:ga:c0a2184572ff309260b3",
+   "employer": "Kaiser Permanente Northern California",
+   "title": "New grad RN residency window, Kaiser Permanente Northern California: expected to open Jan 3, 2027 · only about 3 days to apply · ADN, BSN, or entry-level MSN ac",
+   "location": "Oakland, CA",
+   "url": "https://nursegradalert.com/programs/kaiser-permanente-northern-california-rn-residency#expected-to-open-jan-3-2027-only-about-3-days-to-apply-adn-b",
+   "source": "gmail_alerts",
+   "kind": "announcement",
+   "found_at": "2027-01-01T21:10:09Z",
+   "bh_tag": false,
+   "tier": "A",
+   "tracked": false
+  },
+  {
+   "id": "find:ga:bddc0a515f6ea48056e0",
+   "employer": "UCSF Medical Center",
+   "title": "New grad RN residency window, UCSF Medical Center: expected to open Jan 11, 2027 · only about 8 days to apply · ADN, BSN, or entry-level MSN accepted [pointer: ",
+   "location": "San Francisco, CA",
+   "url": "https://nursegradalert.com/programs/ucsf-health-new-nurse-residency#expected-to-open-jan-11-2027-only-about-8-days-to-apply-adn-",
+   "source": "gmail_alerts",
+   "kind": "announcement",
+   "found_at": "2027-01-01T21:10:09Z",
+   "bh_tag": false,
+   "tier": "A",
+   "tracked": false
+  },
+  {
+   "id": "find:2260525",
+   "employer": "alameda_health",
+   "title": "Clinical Nurse II",
+   "location": "Oakland, CA, United States",
+   "url": "https://alameda-health-system-careers.hctsportals.com/jobs/2260525-clinical-nurse-ii",
+   "source": "alameda_health",
+   "kind": "posting",
+   "found_at": "2027-01-01T15:30:41Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false
+  },
+  {
+   "id": "find:2260496",
+   "employer": "alameda_health",
+   "title": "SLH Charge Nurse",
+   "location": "San Leandro, CA, United States",
+   "url": "https://alameda-health-system-careers.hctsportals.com/jobs/2260496-slh-charge-nurse",
+   "source": "alameda_health",
+   "kind": "posting",
+   "found_at": "2027-01-01T15:30:41Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 2,
+    "experience_quote": "Minimum Experience : Two years of experience as a Registered Nurse II with AHS or the equivalent of three years full-time professional nursing experience in a large acute facility in the clinical area of application.",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "San Leandro",
+    "restricted_to_internal": true,
+    "deadline_verbatim": "",
+    "checked_at": "2027-01-01T15:33:03Z"
+   }
+  },
+  {
+   "id": "find:2260517",
+   "employer": "alameda_health",
+   "title": "SLH RN II",
+   "location": "San Leandro, CA, United States",
+   "url": "https://alameda-health-system-careers.hctsportals.com/jobs/2260517-slh-rn-ii",
+   "source": "alameda_health",
+   "kind": "posting",
+   "found_at": "2027-01-01T15:30:41Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 1,
+    "experience_quote": "Minimum Experience : Six months experience as a Registered Nurse I with AHS or the equivalent of one year full time recent experience at a comparable level in a minimum 100-bed hospital or in the area of specialty;",
+    "behavioral_health": false,
+    "employment_type": "Part Time",
+    "work_city": "San Leandro",
+    "restricted_to_internal": true,
+    "deadline_verbatim": "",
+    "checked_at": "2027-01-01T15:33:11Z"
+   }
+  },
+  {
+   "id": "find:R2663037",
+   "employer": "stanford_health",
+   "title": "Patient Care Manager (RN) - Immunology and Nephrology",
+   "location": "STANFORD, California, United States of America",
+   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2663037",
+   "source": "stanford_health",
+   "kind": "posting",
+   "found_at": "2027-01-01T15:30:16Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 3,
+    "experience_quote": "Three (3) years of progressively responsible and directly related work experience.",
+    "behavioral_health": false,
+    "employment_type": "Full-time",
+    "work_city": "Stanford",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2027-01-01T15:33:17Z"
+   }
+  },
+  {
+   "id": "find:JR0018190",
+   "employer": "john_muir",
+   "title": "RN - Case Manager - As Utilization Management - Part Time - 8 Hour - PM's",
+   "location": "Concord",
+   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---Case-Manager---As-Utilization-Management---Part-Time---8-Hour---PM-s_JR0018190",
+   "source": "john_muir",
+   "kind": "posting",
+   "found_at": "2027-01-01T15:30:15Z",
+   "bh_tag": false,
+   "tier": null,
+   "tracked": false,
+   "screen": {
+    "new_grad_ok": false,
+    "experience_years_required": 0,
+    "experience_quote": "3 years Nursing - Medical/Surgical Preferred or 3 years Nursing - Critical Care Preferred",
+    "behavioral_health": false,
+    "employment_type": "",
+    "work_city": "Concord",
+    "restricted_to_internal": false,
+    "deadline_verbatim": "",
+    "checked_at": "2027-01-01T15:33:20Z"
+   }
+  },
   {
    "id": "find:ga:02a9fd1406ec8a678e75",
    "employer": "(see employer page)",
@@ -381,17 +516,26 @@
    }
   },
   {
-   "id": "find:69931",
-   "employer": "Adventist Health",
-   "title": "RN, Part Time Regular, Night Shift",
+   "id": "tracked:2027-01-adventist-st-helena-medsurg-pt-nights-69931",
+   "employer": "Adventist Health St. Helena (Napa)",
+   "title": "RN, Part Time Regular, Night Shift, Med/Surg Acute 2, 12-hour (Saint Helena, req 69931)",
    "location": "Saint Helena, CA, United States",
    "url": "https://ecvz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69931",
-   "source": "adventist",
+   "source": "tracked",
    "kind": "posting",
    "found_at": "2026-12-30T15:30:33Z",
    "bh_tag": false,
    "tier": null,
-   "tracked": false,
+   "tracked": true,
+   "close_at": null,
+   "close_source": null,
+   "date_verified_at": null,
+   "license_by": null,
+   "required_docs": [],
+   "last_seen_live": "2027-01-01",
+   "new_grad_window": false,
+   "window_state": null,
+   "window_checked_at": null,
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -27626,7 +27770,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2027-01-01T13:16:33Z",
+   "window_checked_at": "2027-01-02T02:16:30Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43903,8 +44047,8 @@
    "tier": "A",
    "tracked": true,
    "close_at": "2027-01-05T20:59:00-08:00",
-   "close_source": "Verified on the employer page text: kaiserpermanentejobs.org/nurse-residency-career, Northern California block, read 2026-11-20 08:30 PT, verbatim: 'Cohort 1 | Application Dates: (Applications close at 8:59 PM PT) January 3 - 5, 2027 | Information Sessions: December 14, 2026, at 12:00 PM PT ... December 18, 2026, 10:00 AM PT | California RN License Deadline: March 28, 2027 | Start Date: April 5, 2027'. Window OPENS Jan 3; closes 8:59 PM PT Jan 5.",
-   "date_verified_at": "2026-11-20T16:30:00Z",
+   "close_source": "Verified on the employer page text: kaiserpermanentejobs.org/nurse-residency-career, Northern California block, read 2026-11-20 08:30 PT, verbatim: 'Cohort 1 | Application Dates: (Applications close at 8:59 PM PT) January 3 - 5, 2027 | Information Sessions: December 14, 2026, at 12:00 PM PT ... December 18, 2026, 10:00 AM PT | California RN License Deadline: March 28, 2027 | Start Date: April 5, 2027'. Window OPENS Jan 3; closes 8:59 PM PT Jan 5. Re-read Fri 1/1 19:05 PT (2027-01-02 10:05 +07) by the K1 session: same sentence, unchanged.",
+   "date_verified_at": "2027-01-02T03:05:23Z",
    "license_by": null,
    "required_docs": [
     "resume",
@@ -43918,7 +44062,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2027-01-01T13:16:32Z",
+   "window_checked_at": "2027-01-02T02:16:29Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43951,7 +44095,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2027-01-01T13:16:33Z",
+   "window_checked_at": "2027-01-02T03:16:25Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -43984,7 +44128,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2027-01-01T13:16:34Z",
+   "window_checked_at": "2027-01-02T03:16:26Z",
    "screen": {
     "new_grad_ok": true,
     "experience_years_required": 0,
@@ -45024,214 +45168,6 @@
    "tracked": false
   },
   {
-   "id": "find:97928963264",
-   "employer": "dignity",
-   "title": "RN Labor and Delivery",
-   "location": "Redwood City, CA",
-   "url": "https://careers-commonspirit.icims.com/jobs/484089/login",
-   "source": "dignity",
-   "kind": "posting",
-   "found_at": "2026-07-17T22:47:12Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:442626",
-   "employer": "Providence",
-   "title": "RN - Outpatient Surgery - Full Time Day",
-   "location": "Santa Rosa, CA",
-   "url": "https://providence.jobs/santa-rosa-ca/rn-outpatient-surgery-full-time-day/49A10527A5DC4385A63F24AA9A7DFC90/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-07-16T21:15:21Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:27889_5001211678006",
-   "employer": "Satellite Holdings, LLC",
-   "title": "Nephrology Dialysis RN",
-   "location": "San Leandro, CA",
-   "url": "https://www.vivian.com/external-facility-job/27889_5001211678006/",
-   "source": "vivian_health",
-   "kind": "posting",
-   "found_at": "2026-07-16T01:53:55Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:444372",
-   "employer": "Providence",
-   "title": "RN - Gastroenterology - Full Time Day",
-   "location": "Petaluma, CA",
-   "url": "https://providence.jobs/petaluma-ca/rn-gastroenterology-full-time-day/C25D1A68543D4D6ABEDC7779A609E785/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-07-15T04:56:06Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:965e60b7cfd64820b7774bae",
-   "employer": "stanford_health",
-   "title": "Clinical Nurse (RN), BMT/CT Clinic",
-   "location": "PALO ALTO, California, United States of America",
-   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2657926/Clinical-Nurse-RN-BMT-CT-Clinic",
-   "source": "stanford_health",
-   "kind": "posting",
-   "found_at": "2026-07-15T01:22:04Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:445858",
-   "employer": "Providence",
-   "title": "Advanced Specialty Staff RN - Chemotherapy - per diem",
-   "location": "Santa Rosa, CA",
-   "url": "https://providence.jobs/santa-rosa-ca/advanced-specialty-staff-rn-chemotherapy-per-diem/0CB18F1019F34E7089E1EFFC3AA1CDAF/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-07-14T01:08:29Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:JR0017708",
-   "employer": "john_muir",
-   "title": "RN - Ambulatory Clinic Telephone Triage - Per Diem - Variable Shift",
-   "location": "Walnut Creek",
-   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Walnut-Creek/RN---Ambulatory-Clinic-Telephone-Triage---Per-Diem---Variable-Shift_JR0017708",
-   "source": "john_muir",
-   "kind": "posting",
-   "found_at": "2026-07-13T15:26:26Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:27889_5001210889006",
-   "employer": "Satellite Holdings, LLC",
-   "title": "Home Dialysis RN",
-   "location": "San Francisco, CA",
-   "url": "https://www.vivian.com/external-facility-job/27889_5001210889006/",
-   "source": "vivian_health",
-   "kind": "posting",
-   "found_at": "2026-07-11T07:16:43Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:JR0017682",
-   "employer": "john_muir",
-   "title": "RN - BHC Adult Psychiatric Services-Inpatient - Per Diem - 8 Hour - Variable Shift - CNAB",
-   "location": "Concord",
-   "url": "https://jmh.wd5.myworkdayjobs.com/JohnMuirHealthCareers/job/Concord/RN---BHC-Adult-Psychiatric-Services-Inpatient---Per-Diem---8-Hour---Variable-Shift---CNAB_JR0017682-1",
-   "source": "john_muir",
-   "kind": "posting",
-   "found_at": "2026-07-10T21:35:24Z",
-   "bh_tag": true,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:440079",
-   "employer": "Providence",
-   "title": "RN - Surgery General - Per Diem Variable",
-   "location": "Napa, CA",
-   "url": "https://providence.jobs/napa-ca/rn-surgery-general-per-diem-variable/D3652A2F2A5F45FD8214AC77B6C45358/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-07-10T16:59:19Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:94195a25466d1214f0b616a7",
-   "employer": "stanford_health",
-   "title": "Clinical Nurse (RN), Adult Emergency Department - 12HR Nights .90",
-   "location": "PALO ALTO, California, United States of America",
-   "url": "https://careers.stanfordhealthcare.org/us/en/job/R2656676/Clinical-Nurse-RN-Adult-Emergency-Department-12HR-Nights-90",
-   "source": "stanford_health",
-   "kind": "posting",
-   "found_at": "2026-07-10T10:52:28Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:2201399",
-   "employer": "alameda_health",
-   "title": "AHD Registered Nurse - Park Bridge",
-   "location": "Alameda, CA, United States",
-   "url": "https://alameda-health-system-careers.hctsportals.com/jobs/2201399-ahd-registered-nurse-park-bridge",
-   "source": "alameda_health",
-   "kind": "posting",
-   "found_at": "2026-07-08T17:34:08Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:20eb4dd3b4bae340d9adb52d",
-   "employer": "Veterans Health Administration",
-   "title": "Community Living Center (CLC) Registered Nurse",
-   "location": "San Francisco, California",
-   "url": "https://www.usajobs.gov:443/job/875734600",
-   "source": "usajobs",
-   "kind": "posting",
-   "found_at": "2026-07-08T17:03:40Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:afa37734064e532e14c5549d",
-   "employer": "Veterans Health Administration",
-   "title": "PACT Registered Nurse",
-   "location": "San Francisco, California",
-   "url": "https://www.usajobs.gov:443/job/875704800",
-   "source": "usajobs",
-   "kind": "posting",
-   "found_at": "2026-07-08T15:00:25Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:440310",
-   "employer": "Providence",
-   "title": "Trauma Quality Assurance RN - Full Time Day",
-   "location": "Santa Rosa, CA",
-   "url": "https://providence.jobs/santa-rosa-ca/trauma-quality-assurance-rn-full-time-day/7D1EDD390FDC4B6EA6BCECD264CB2EE4/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-07-07T21:39:50Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:444231",
-   "employer": "Providence",
-   "title": "RN - Emergency Services - FT Night",
-   "location": "Healdsburg, CA",
-   "url": "https://providence.jobs/healdsburg-ca/rn-emergency-services-ft-night/55CAC6B3668E4614823A0799C40E1C95/job/",
-   "source": "providence",
-   "kind": "posting",
-   "found_at": "2026-07-06T17:17:52Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
    "id": "tracked:2026-06-providence-srmh-ed",
    "employer": "Providence Santa Rosa Memorial Hospital",
    "title": "RN Resident - Multiple Specialties - SRMH AUG 2026 (Med-Surg 4W Tele dept; replaces ED-only req)",
@@ -45424,7 +45360,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2027-01-01T13:16:31Z"
+   "window_checked_at": "2027-01-02T02:16:28Z"
   },
   {
    "id": "tracked:2026-08-va-rn-open-continuous",
@@ -45951,7 +45887,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "scheduled",
-   "window_checked_at": "2027-01-01T13:16:32Z"
+   "window_checked_at": "2027-01-02T02:16:28Z"
   },
   {
    "id": "tracked:2026-seneca-perdiem-youth-bh-rn",
@@ -46145,7 +46081,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2027-01-01T13:16:32Z"
+   "window_checked_at": "2027-01-02T02:16:28Z"
   },
   {
    "id": "tracked:2026-john-muir-bhc-psych-perdiem",
@@ -46470,7 +46406,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2027-01-01T13:16:32Z"
+   "window_checked_at": "2027-01-02T02:16:29Z"
   },
   {
    "id": "tracked:2026-sf-dph-phn-2830",
@@ -46893,7 +46829,7 @@
    "required_docs": [
     "resume"
    ],
-   "last_seen_live": true,
+   "last_seen_live": false,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
@@ -47297,7 +47233,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2027-01-01T13:16:33Z"
+   "window_checked_at": "2027-01-02T03:16:26Z"
   },
   {
    "id": "tracked:2027-spring-el-camino-newgrad-er",
@@ -47846,7 +47782,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "closed",
-   "window_checked_at": "2027-01-01T13:16:33Z"
+   "window_checked_at": "2027-01-02T03:16:26Z"
   },
   {
    "id": "tracked:2027-02-providence-ca-rn-residency",
@@ -47868,7 +47804,7 @@
    "last_seen_live": true,
    "new_grad_window": true,
    "window_state": "unknown",
-   "window_checked_at": "2027-01-01T13:16:34Z"
+   "window_checked_at": "2027-01-02T03:16:26Z"
   },
   {
    "id": "tracked:2026-11-marin-county-csu-mh-rn-perdiem-1449",
@@ -48950,7 +48886,7 @@
     "cover_letter",
     "resume"
    ],
-   "last_seen_live": true,
+   "last_seen_live": false,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
