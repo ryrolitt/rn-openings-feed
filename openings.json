@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T06:18:45Z",
+ "generated_at": "2027-01-02T08:20:06Z",
  "region": "San Francisco Bay Area",
  "postings": [
   {
@@ -46829,7 +46829,7 @@
    "required_docs": [
     "resume"
    ],
-   "last_seen_live": true,
+   "last_seen_live": false,
    "new_grad_window": false,
    "window_state": null,
    "window_checked_at": null
