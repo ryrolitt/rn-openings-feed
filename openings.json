@@ -1,8 +1,34 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T15:17:52Z",
+ "generated_at": "2027-01-02T15:38:32Z",
  "region": "San Francisco Bay Area",
  "postings": [
+  {
+   "id": "find:mon:3046289a99491d573035",
+   "employer": "Sutter Health Bay Area",
+   "title": "Staff Nurse I/New Grad FLEX Position at Sutter Health | ResuMinder Jobs",
+   "location": "",
+   "url": "https://resuminder.com/jobs/80712754-staff-nurse-i-new-grad-flex-position-at-sutter-health",
+   "source": "monitors",
+   "kind": "announcement",
+   "found_at": "2027-01-02T15:33:38Z",
+   "bh_tag": false,
+   "tier": "A",
+   "tracked": false
+  },
+  {
+   "id": "find:mon:506f7972f439d31e72c6",
+   "employer": "Sutter Health Bay Area",
+   "title": "Staff Nurse I/New Grad FLEX Position - Oakland, CA - Sutter Health | Betterleap",
+   "location": "",
+   "url": "https://ai.betterleap.com/jobs/staff-nurse-i-new-grad-flex-position-oakland-ca-sutter-health-fcd57542-6c6e-4a41-8d8c-a66edc4d5d6c",
+   "source": "monitors",
+   "kind": "announcement",
+   "found_at": "2027-01-02T15:33:38Z",
+   "bh_tag": false,
+   "tier": "A",
+   "tracked": false
+  },
   {
    "id": "find:ga:c0a2184572ff309260b3",
    "employer": "Kaiser Permanente Northern California",
@@ -45137,32 +45163,6 @@
    "source": "usajobs",
    "kind": "posting",
    "found_at": "2026-07-20T13:11:09Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:97928963312",
-   "employer": "dignity",
-   "title": "RN Cardiac Telemetry",
-   "location": "Redwood City, CA",
-   "url": "https://careers-commonspirit.icims.com/jobs/484091/login",
-   "source": "dignity",
-   "kind": "posting",
-   "found_at": "2026-07-17T22:47:12Z",
-   "bh_tag": false,
-   "tier": null,
-   "tracked": false
-  },
-  {
-   "id": "find:97928963296",
-   "employer": "dignity",
-   "title": "RN Labor and Delivery",
-   "location": "Redwood City, CA",
-   "url": "https://careers-commonspirit.icims.com/jobs/484090/login",
-   "source": "dignity",
-   "kind": "posting",
-   "found_at": "2026-07-17T22:47:12Z",
    "bh_tag": false,
    "tier": null,
    "tracked": false
